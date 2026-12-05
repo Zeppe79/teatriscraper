@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-04T23:38:02.367984+00:00",
-  "count": 374,
+  "last_updated": "2026-12-05T13:58:26.150385+00:00",
+  "count": 367,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1012,54 +1012,6 @@
       "is_past": true
     },
     {
-      "id": "2aae5631dc8b",
-      "title": "Wallace and Gromit: the curse of the were-Rabbit",
-      "date": "2026-12-04",
-      "time": "10:30",
-      "venue": "Teatro Comunale di Pergine",
-      "location": "Pergine Valsugana",
-      "description": "Teatro per le scuole  2026-2027 | Teatro comunale di Pergine | ore 10.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/4-dicembre/28140434-1-ita-IT/4-dicembre_opengraph.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/752957",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/752957"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "f247c19f0713",
-      "title": "Storia di Pinocchio",
-      "date": "2026-12-04",
-      "time": "11:00",
-      "venue": "",
-      "location": "Vallelaghi",
-      "description": "Viva Pinocchio! | ore 11.00",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/pinocchio-vallelaghi/28232936-1-ita-IT/Pinocchio-Vallelaghi_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/755681",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/755681"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "d7712d562dae",
-      "title": "Ma come siamo contenti",
-      "date": "2026-12-04",
-      "time": "15:30",
-      "venue": "Teatro Comunale di Pergine",
-      "location": "Pergine Valsugana",
-      "description": "ore 15.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/sfondo-ocra/27441268-1-ita-IT/sfondo-ocra_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/756205",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/756205"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
       "id": "bebffbd39d9d",
       "title": "Ma come siamo contenti",
       "date": "2026-12-04",
@@ -1073,87 +1025,7 @@
         "https://www.teatrodipergine.it/component/content/article/122-archivio/archivio-2026-2027/altri-eventi-2026-2027/3031-ma-come-siamo-contenti"
       ],
       "source_name": "teatrodipergine.it",
-      "is_past": false
-    },
-    {
-      "id": "e12001c4f162",
-      "title": "La società dei ribelli",
-      "date": "2026-12-04",
-      "time": "20:30",
-      "venue": "",
-      "location": "Palù del Fersina",
-      "description": "Cultura in rete 2026: storie, luoghi e comunità in connessione | ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/4-dicembre-2026-ribelli/28139433-1-ita-IT/4-dicembre-2026-RIBELLI_opengraph.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/752920",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/752920"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "41dc194ea01b",
-      "title": "MOR. Storia per le mie madri",
-      "date": "2026-12-04",
-      "time": "20:30",
-      "venue": "Teatro Cuminetti",
-      "location": "Trento",
-      "description": "ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/mor.-storia-per-le-mie-madri-_-fori-festival-12-ph-agnezka-kolacka/28231306-1-ita-IT/Mor.-Storia-per-le-mie-madri-_-Fori-Festival-12-ph-Agnezka-Kolacka_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/755456",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/755456"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "1f01f61bdfeb",
-      "title": "L'eterno sussurro di storie",
-      "date": "2026-12-04",
-      "time": "20:30",
-      "venue": "",
-      "location": "Canal San Bovo",
-      "description": "ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/sussurro/28248498-1-ita-IT/Sussurro_opengraph.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/756165",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/756165"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "18c11d5e7a36",
-      "title": "L’invidia dell’orso – Commedia (con musica) transanimalista e transalpina",
-      "date": "2026-12-04",
-      "time": "20:45",
-      "venue": "Teatro del Centro Scolastico di Borgo",
-      "location": "Borgo Valsugana",
-      "description": "Teatro di Borgo Valsugana | Stagione 2026/2027 | ore 20.45",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/753957",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/753957"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "2968dab7b20a",
-      "title": "Complessità – Il gioco della vita",
-      "date": "2026-12-04",
-      "time": "20:45",
-      "venue": "Cinema Teatro Comunale di Tesero",
-      "location": "Tesero",
-      "description": "Teatro Fiemme | Stagione 2026/2027 | ore 20.45",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/754679",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/754679"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
+      "is_past": true
     },
     {
       "id": "a8e4b9aa4eee",
@@ -1292,7 +1164,7 @@
       "venue": "",
       "location": "Tenna",
       "description": "ore 20.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/755710",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/755710"
@@ -1308,7 +1180,7 @@
       "venue": "Teatro di Meano",
       "location": "Trento",
       "description": "Stagione professionale 2026-2027 | Teatro di Meano | ore 20.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/olga/28153566-1-ita-IT/Olga_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/753364",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753364"
@@ -1420,7 +1292,7 @@
       "venue": "Teatro San Marco",
       "location": "Trento",
       "description": "La famiglia va a teatro 2026/2027 | ore 15.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/fvatclownerentola/28187328-1-ita-IT/FVATclownerentola_opengraph.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754379",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754379"
@@ -1436,7 +1308,7 @@
       "venue": "Teatro Comunale di Pergine",
       "location": "Pergine Valsugana",
       "description": "Teatro ragazzi  2026-2027 | Teatro comunale di Pergine | ore 16.00",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/gliultimiorsipolari/28138901-1-ita-IT/gliultimiorsipolari_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/752902",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/752902"
@@ -1484,7 +1356,7 @@
       "venue": "",
       "location": "Storo",
       "description": "Teatro di Storo | Stagione 2026/2027 | ore 16.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/753946",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753946"
@@ -1516,7 +1388,7 @@
       "venue": "",
       "location": "Borgo Chiese",
       "description": "Teatro Giudicarie | Stagione 2026/2027 | ore 17.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754323",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754323"
@@ -1660,7 +1532,7 @@
       "venue": "Teatro Comunale di Pergine",
       "location": "Pergine Valsugana",
       "description": "Fuoristagione 2026-2027 | Teatro comunale di Pergine | ore 20.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/tempoorfano22/28138407-1-ita-IT/tempoorfano2_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/752883",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/752883"
@@ -1760,22 +1632,6 @@
       "source_url": "https://www.crushsite.it/it/musica/2026/nomadi-live-tour-20252026.html",
       "source_urls": [
         "https://www.crushsite.it/it/musica/2026/nomadi-live-tour-20252026.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "0e9bae175c5f",
-      "title": "Vinti'e maju - Paolo Angeli & Tenore Murales di Orgosolo",
-      "date": "2026-12-11",
-      "time": "21:00",
-      "venue": "Teatro SanbàPolis, Via della Malpensada, Trento",
-      "location": "Trento",
-      "description": "VINTI ‘E MAJU unisce la tradizione musicale sarda alla sperimentazione contemporanea, mettendo in dialogo la chitarra sarda preparata di Paolo Angeli e il canto gutturale del Tenore Murales di Orgosolo, espressione di una delle più antiche polivocalità del Mediterraneo. L’incontro nasce dall’assimilazione dei linguaggi tradizionali del Tenore e si apre a improvvisazione, post-rock e jazz d’avanguardia, tra ritmi ancestrali, registrazioni storiche e paesaggi sonori imprevedibili. Il risultato è u",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/070359-rororo.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/vintie-maju-paolo-angeli-tenore-murales-di-orgosolo.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2026/vintie-maju-paolo-angeli-tenore-murales-di-orgosolo.html"
       ],
       "source_name": "crushsite.it",
       "is_past": false
@@ -1937,22 +1793,6 @@
       "source_url": "https://www.crushsite.it/it/musica/2026/lucia-de-carvalho-paesaggi-sonori.html",
       "source_urls": [
         "https://www.crushsite.it/it/musica/2026/lucia-de-carvalho-paesaggi-sonori.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "a238553fa3b9",
-      "title": "Festottanta: Radiottanta e Dj set Andy (Bluvertigo)",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "venue": "Teatro SanbàPolis, Via della Malpensada, Trento",
-      "location": "Trento",
-      "description": "Preparatevi a un viaggio nel decennio che ha fatto la storia della musica! Si parte con DJ Ale Cocca per entrare subito nell'atmosfera, poi sul palco l’energia live dei Radiottanta insieme ad Andy dei Bluvertigo che vi accompagnerà anche per l’ultima  parte di serata con il suo Dj set esclusivo, rigorosamente anni '80. Una notte di grandi successi e ricordi… rigorosamente al ritmo degli eighties! Informazioni complete e biglietti: https://www.centrosantachiara.it",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/070964-3444343.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/festottanta-radiottanta-e-dj-set-andy-bluvertigo.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2026/festottanta-radiottanta-e-dj-set-andy-bluvertigo.html"
       ],
       "source_name": "crushsite.it",
       "is_past": false
@@ -2195,6 +2035,22 @@
         "https://www.cultura.trentino.it/content/view/full/753369"
       ],
       "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "6fae8ef1893f",
+      "title": "Scrooge e gli spiriti del Natale",
+      "date": "2026-12-18",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "informazioni, costi e calendario completo in www.artelaghi.it e www.trentinospettacoli.it",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070374-0494345.jpg",
+      "source_url": "https://www.crushsite.it/it/cinema/2026/scrooge-e-gli-spiriti-del-natale_129431_129546_129849_129855_129955_130105_130150_130169_130541.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/cinema/2026/scrooge-e-gli-spiriti-del-natale_129431_129546_129849_129855_129955_130105_130150_130169_130541.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -2499,6 +2355,22 @@
         "https://www.cultura.trentino.it/content/view/full/754429"
       ],
       "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "6d68fcd44629",
+      "title": "Bentornati al sud",
+      "date": "2026-12-26",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "informazioni, costi e calendario completo in www.artelaghi.it e www.trentinospettacoli.it",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/071075-04040404.jpg",
+      "source_url": "https://www.crushsite.it/it/cinema/2026/bentornati-al-sud_130542.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/cinema/2026/bentornati-al-sud_130542.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -5876,6 +5748,22 @@
       "source_url": "https://www.cultura.trentino.it/content/view/full/754789",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754789"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "2eb3179f414e",
+      "title": "Come ammazzare la moglie o il marito senza tanti perché",
+      "date": "2027-03-05",
+      "time": "20:30",
+      "venue": "Teatro di Villazzano",
+      "location": "Trento",
+      "description": "Teatro di Villazzano - Stagione 2026/2027 | Stagione comica   | ore 20.30",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/753005",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/753005"
       ],
       "source_name": "cultura.trentino.it",
       "is_past": false
