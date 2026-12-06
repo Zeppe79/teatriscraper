@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05T22:55:13.580248+00:00",
-  "count": 367,
+  "last_updated": "2026-12-06T14:07:53.528317+00:00",
+  "count": 355,
   "events": [
     {
       "id": "06d96a048e56",
@@ -980,22 +980,6 @@
       "is_past": true
     },
     {
-      "id": "e5b9a06428ce",
-      "title": "Mondi Sonori | Risonanze della ricerca artistica",
-      "date": "2026-12-03",
-      "time": "09:30",
-      "venue": "Conservatorio di musica \"F. A. Bonporti\"",
-      "location": "Trento",
-      "description": "dalle ore 9.30 di giovedì 3 dicembre",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/mondi-sonori3/28234439-1-ita-IT/Mondi-Sonori_opengraph.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/755717",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/755717"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": true
-    },
-    {
       "id": "2dd8279584f4",
       "title": "La (in)coscienza di Zeno",
       "date": "2026-12-03",
@@ -1028,22 +1012,6 @@
       "is_past": true
     },
     {
-      "id": "a8e4b9aa4eee",
-      "title": "Naso di legno",
-      "date": "2026-12-05",
-      "time": "10:30",
-      "venue": "Palazzo dei Panni",
-      "location": "Arco",
-      "description": "Viva Pinocchio! | ore 10.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/viva-pinocchio_naso-di-legno/28191654-1-ita-IT/Viva-Pinocchio_naso-di-legno_opengraph.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/754964",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/754964"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
       "id": "3d799b9650d2",
       "title": "Ma come siamo contenti",
       "date": "2026-12-05",
@@ -1057,200 +1025,7 @@
         "https://www.teatrodipergine.it/component/content/article/122-archivio/archivio-2026-2027/altri-eventi-2026-2027/3031-ma-come-siamo-contenti"
       ],
       "source_name": "teatrodipergine.it",
-      "is_past": false
-    },
-    {
-      "id": "95d41af0cf9a",
-      "title": "Fagioli",
-      "date": "2026-12-05",
-      "time": "17:00",
-      "venue": "",
-      "location": "Frassilongo",
-      "description": "Cultura in rete 2026: storie, luoghi e comunità in connessione | ore 17.00",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/5-dicembre-2026/28240239-1-ita-IT/5-dicembre-2026_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/755881",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/755881"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "f64d8a086bc3",
-      "title": "A chi tocca mia moglie?",
-      "date": "2026-12-05",
-      "time": "20:30",
-      "venue": "Teatro di Villazzano",
-      "location": "Trento",
-      "description": "Teatro di Villazzano - Stagione 2026/2027 | Teatro amatoriale | ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/vil26_27_post_1080x13502-13/28131976-1-ita-IT/Vil26_27_Post_1080x13502-1_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/753008",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/753008"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "705d63286674",
-      "title": "MAYBE – non tutto è come sembra",
-      "date": "2026-12-05",
-      "time": "20:30",
-      "venue": "",
-      "location": "Castelnuovo",
-      "description": "ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/753464",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/753464"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "8b3b7e92eb95",
-      "title": "Ho deciso de no morir",
-      "date": "2026-12-05",
-      "time": "20:30",
-      "venue": "Teatro Comunale di Pergine",
-      "location": "Pergine Valsugana",
-      "description": "ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/754418",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/754418",
-        "https://www.cultura.trentino.it/content/view/full/756214"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "3fbb4f5b60eb",
-      "title": "L’invidia dell’orso – Commedia (con musica) transanimalista e transalpina",
-      "date": "2026-12-05",
-      "time": "20:30",
-      "venue": "Cinema Teatro di Cembra Lisignago",
-      "location": "Cembra Lisignago",
-      "description": "Teatro di Cembra - Lisignago | Stagione 2026/2027 | ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/754664",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/754664"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "0f43e3907d34",
-      "title": "Volpone",
-      "date": "2026-12-05",
-      "time": "20:30",
-      "venue": "",
-      "location": "Ala",
-      "description": "ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/755709",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/755709"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "763f53c1ea2a",
-      "title": "Na gabia de mati",
-      "date": "2026-12-05",
-      "time": "20:30",
-      "venue": "",
-      "location": "Tenna",
-      "description": "ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/755710",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/755710"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "f965e5ed53f4",
-      "title": "I cioccolatini di Olga",
-      "date": "2026-12-05",
-      "time": "20:30",
-      "venue": "Teatro di Meano",
-      "location": "Trento",
-      "description": "Stagione professionale 2026-2027 | Teatro di Meano | ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/olga/28153566-1-ita-IT/Olga_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/753364",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/753364"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "e25f011fd297",
-      "title": "B.R.A.T.S. Brave Ragazze Ancora Tutte Single",
-      "date": "2026-12-05",
-      "time": "20:45",
-      "venue": "Teatro Comunale Luigi Pirandello di Civezzano",
-      "location": "Civezzano",
-      "description": "ore 20.45",
-      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/753472",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/753472"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "60a53e2fa46e",
-      "title": "Boxeur – Una storia antifascista",
-      "date": "2026-12-05",
-      "time": "20:45",
-      "venue": "Teatro Valle dei Laghi di Vezzano",
-      "location": "",
-      "description": "Vallelaghi - Teatro Valle dei Laghi | Stagione 2026/2027 | ore 20.45",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/753890",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/753890"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "7f428e2b31c8",
-      "title": "Chat a due piazze",
-      "date": "2026-12-05",
-      "time": "20:45",
-      "venue": "",
-      "location": "Revò",
-      "description": "ore 20.45",
-      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/754419",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/754419"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "b4f01c3a82b3",
-      "title": "Tina Merlin – La donna del Vajont",
-      "date": "2026-12-05",
-      "time": "21:00",
-      "venue": "Teatro Giacomo Sartori",
-      "location": "Ala",
-      "description": "Teatro Ala | Stagione 2026/2027 | ore 21.00",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/754640",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/754640"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
+      "is_past": true
     },
     {
       "id": "60b1c0178bff",
@@ -1266,23 +1041,7 @@
         "https://www.crushsite.it/it/musica/2026/max-gazze-lornamento-delle-cose-secondarie-in-teatro.html"
       ],
       "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "204060e3045e",
-      "title": "Cinemamore - Lavarone",
-      "date": "2026-12-05",
-      "time": "21:00",
-      "venue": "Cinema Teatro Dolomiti, Lavarone (Tn)",
-      "location": "Lavarone",
-      "description": "Ingresso libero",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/070700-4034934.jpg",
-      "source_url": "https://www.crushsite.it/it/cinema/2026/cinemamore-lavarone.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/cinema/2026/cinemamore-lavarone.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
+      "is_past": true
     },
     {
       "id": "2a3d8e9012e4",
@@ -1516,7 +1275,7 @@
       "venue": "",
       "location": "Trento",
       "description": "Dire di sé | Corpi, tracce e lavori delle donne tra cura, confini e autodeterminazione | alle 18.30 e alle 21.00 a Spazio Artificio",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/dire-di-se-_slide1_ig-pequod-compagnia2/28226550-1-ita-IT/Dire-di-se-_slide1_IG-Pequod-Compagnia_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/755441",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/755441"
@@ -1548,7 +1307,7 @@
       "venue": "Auditorium Polo Scolastico di Cles",
       "location": "Cles",
       "description": "Teatro Val di Non | Stagione 2026/2027 | ore 20.45",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754780",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754780"
@@ -1580,7 +1339,7 @@
       "venue": "Teatro di Villazzano",
       "location": "Trento",
       "description": "Teatro di Villazzano - Stagione 2026/2027 | Degusta Teatro | ore 20.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/2.-atomic-tales-1130x650/28142398-1-ita-IT/2.-Atomic-tales-1130x650_opengraph.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/753019",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753019"
@@ -1596,7 +1355,7 @@
       "venue": "",
       "location": "Tre Ville",
       "description": "ore 20.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/755712",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/755712"
@@ -1612,7 +1371,7 @@
       "venue": "",
       "location": "Mori",
       "description": "ore 20.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/755711",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/755711"
@@ -1637,6 +1396,22 @@
       "is_past": false
     },
     {
+      "id": "0e9bae175c5f",
+      "title": "Vinti'e maju - Paolo Angeli & Tenore Murales di Orgosolo",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "venue": "Teatro SanbàPolis, Via della Malpensada, Trento",
+      "location": "Trento",
+      "description": "VINTI ‘E MAJU unisce la tradizione musicale sarda alla sperimentazione contemporanea, mettendo in dialogo la chitarra sarda preparata di Paolo Angeli e il canto gutturale del Tenore Murales di Orgosolo, espressione di una delle più antiche polivocalità del Mediterraneo. L’incontro nasce dall’assimilazione dei linguaggi tradizionali del Tenore e si apre a improvvisazione, post-rock e jazz d’avanguardia, tra ritmi ancestrali, registrazioni storiche e paesaggi sonori imprevedibili. Il risultato è u",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070359-rororo.jpg",
+      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/vintie-maju-paolo-angeli-tenore-murales-di-orgosolo.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/danza-teatro/2026/vintie-maju-paolo-angeli-tenore-murales-di-orgosolo.html"
+      ],
+      "source_name": "crushsite.it",
+      "is_past": false
+    },
+    {
       "id": "2248fd7c0847",
       "title": "Vita e avventure di Babbo Natale",
       "date": "2026-12-12",
@@ -1644,7 +1419,7 @@
       "venue": "Cinema Teatro di Cembra Lisignago",
       "location": "Cembra Lisignago",
       "description": "Teatro di Cembra - Lisignago | Stagione 2026/2027 | ore 16.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754665",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754665"
@@ -1660,7 +1435,7 @@
       "venue": "Teatro di Meano",
       "location": "Trento",
       "description": "Stagione amatoriale | Teatro di Meano | ore 20.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/gioco2/28148413-1-ita-IT/Gioco_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/753227",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753227",
@@ -1677,7 +1452,7 @@
       "venue": "Teatro Zandonai",
       "location": "Rovereto",
       "description": "Teatro di Rovereto | Stagione 2026/2027 | ore 20.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/753809",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753809"
@@ -1693,7 +1468,7 @@
       "venue": "Auditorium Comunale di Lavis",
       "location": "Lavis",
       "description": "ore 20.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754420",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754420"
@@ -1709,7 +1484,7 @@
       "venue": "",
       "location": "Castelnuovo",
       "description": "ore 20.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754421",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754421"
@@ -1725,7 +1500,7 @@
       "venue": "Teatro Comunale di Pergine",
       "location": "Pergine Valsugana",
       "description": "ore 20.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/755713",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/755713"
@@ -1741,7 +1516,7 @@
       "venue": "",
       "location": "Ville d'Anaunia",
       "description": "ore 20.45",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/753344",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753344"
@@ -1757,7 +1532,7 @@
       "venue": "",
       "location": "Villa Lagarina",
       "description": "ore 20.45",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/755714",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/755714"
@@ -1773,7 +1548,7 @@
       "venue": "",
       "location": "Bleggio Superiore",
       "description": "Teatro Giudicarie | Stagione 2026/2027 | ore 21.00",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754324",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754324"
@@ -5764,6 +5539,38 @@
       "source_url": "https://www.cultura.trentino.it/content/view/full/753005",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753005"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "c87970b8951d",
+      "title": "Nuda e per pochi soldi",
+      "date": "2027-03-06",
+      "time": "20:45",
+      "venue": "",
+      "location": "Sella Giudicarie",
+      "description": "ore 20.45",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/753299",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/753299"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "467662113a95",
+      "title": "Una donna di prim’ordine",
+      "date": "2027-03-06",
+      "time": "21:00",
+      "venue": "Casa della Comunità di Nago",
+      "location": "Nago-Torbole",
+      "description": "Teatro di Riva del Garda Nago - Torbole | Stagione 2026/2027 | ore 21.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/754108",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/754108"
       ],
       "source_name": "cultura.trentino.it",
       "is_past": false
