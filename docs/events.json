@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-06T23:02:06.080561+00:00",
-  "count": 355,
+  "last_updated": "2026-12-07T16:34:55.208924+00:00",
+  "count": 353,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1044,38 +1044,6 @@
       "is_past": true
     },
     {
-      "id": "2a3d8e9012e4",
-      "title": "Clownerentola",
-      "date": "2026-12-06",
-      "time": "15:30",
-      "venue": "Teatro San Marco",
-      "location": "Trento",
-      "description": "La famiglia va a teatro 2026/2027 | ore 15.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/fvatclownerentola/28187328-1-ita-IT/FVATclownerentola_opengraph.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/754379",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/754379"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "5cc684fd2a99",
-      "title": "Gli ultimi orsi polari",
-      "date": "2026-12-06",
-      "time": "16:00",
-      "venue": "Teatro Comunale di Pergine",
-      "location": "Pergine Valsugana",
-      "description": "Teatro ragazzi  2026-2027 | Teatro comunale di Pergine | ore 16.00",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/gliultimiorsipolari/28138901-1-ita-IT/gliultimiorsipolari_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/752902",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/752902"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
       "id": "fd885007f182",
       "title": "Ma come siamo contenti",
       "date": "2026-12-06",
@@ -1089,39 +1057,7 @@
         "https://www.teatrodipergine.it/component/content/article/122-archivio/archivio-2026-2027/altri-eventi-2026-2027/3031-ma-come-siamo-contenti"
       ],
       "source_name": "teatrodipergine.it",
-      "is_past": false
-    },
-    {
-      "id": "dc4586cdf0be",
-      "title": "Quando arriva Natale?",
-      "date": "2026-12-06",
-      "time": "16:30",
-      "venue": "",
-      "location": "Storo",
-      "description": "Teatro di Storo | Stagione 2026/2027 | ore 16.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/753946",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/753946"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "c7939032838c",
-      "title": "Missione S.P.B.N.",
-      "date": "2026-12-06",
-      "time": "17:30",
-      "venue": "",
-      "location": "Borgo Chiese",
-      "description": "Teatro Giudicarie | Stagione 2026/2027 | ore 17.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/754323",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/754323"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
+      "is_past": true
     },
     {
       "id": "3251e477405a",
@@ -1137,22 +1073,6 @@
         "https://www.crushsite.it/it/cinema/2026/dio-ride_128813_129091_129333_129455_129462_129847_129948.html"
       ],
       "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "32d67ec5175a",
-      "title": "Ma come siamo contenti",
-      "date": "2026-12-08",
-      "time": "16:00",
-      "venue": "Teatro Lux",
-      "location": "Pergine Valsugana",
-      "description": "Altri eventi - La Terza Stagione",
-      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Eventi/macomesiamocontenti1.jpg",
-      "source_url": "https://www.teatrodipergine.it/component/content/article/122-archivio/archivio-2026-2027/altri-eventi-2026-2027/3031-ma-come-siamo-contenti",
-      "source_urls": [
-        "https://www.teatrodipergine.it/component/content/article/122-archivio/archivio-2026-2027/altri-eventi-2026-2027/3031-ma-come-siamo-contenti"
-      ],
-      "source_name": "teatrodipergine.it",
       "is_past": false
     },
     {
@@ -1580,7 +1500,7 @@
       "venue": "Teatro Comunale Luigi Pirandello di Civezzano",
       "location": "Civezzano",
       "description": "ore 10.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754423",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754423"
@@ -1596,7 +1516,7 @@
       "venue": "Teatro di Meano",
       "location": "Trento",
       "description": "Teatro Ragazzi 2026-2027 | Teatro di Meano | ore 16.00",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/gli-ultimi-orsi-polari/28148133-1-ita-IT/Gli-ultimi-orsi-polari_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/753217",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753217"
@@ -1628,7 +1548,7 @@
       "venue": "Auditorium Santa Chiara - Trento",
       "location": "Trento",
       "description": "ore 18.00",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/sfondo-ocra-4282/28059889-1-ita-IT/sfondo-ocra-428_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/750490",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/750490"
@@ -1644,7 +1564,7 @@
       "venue": "Teatro Giacomo Sartori",
       "location": "Ala",
       "description": "Teatro di Ala | Stagione 2026/2027 | ore 18.00",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754641",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754641"
@@ -5576,6 +5496,22 @@
       "is_past": false
     },
     {
+      "id": "e4ecc4d2871a",
+      "title": "Il cuoco con la gamba di legno",
+      "date": "2027-03-07",
+      "time": "16:00",
+      "venue": "Teatro Comunale di Pergine",
+      "location": "Pergine Valsugana",
+      "description": "Teatro ragazzi  2026-2027 | Teatro comunale di Pergine | ore 16.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/752910",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/752910"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
       "id": "d9e40a8b2771",
       "title": "Il cuoco con la gamba di legno",
       "date": "2027-03-07",
@@ -5589,6 +5525,38 @@
         "https://www.teatrodipergine.it/ragazzi/2973-il-cuoco-con-la-gamba-di-legno"
       ],
       "source_name": "teatrodipergine.it",
+      "is_past": false
+    },
+    {
+      "id": "0b42017703de",
+      "title": "Nardo il ghepardo alle zoolimpiadi",
+      "date": "2027-03-07",
+      "time": "17:30",
+      "venue": "",
+      "location": "Tre Ville",
+      "description": "Teatro Giudicarie | Stagione 2026/2027 | ore 17.30",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/754335",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/754335"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "1a730391d431",
+      "title": "Tina Merlin – La donna del Vajont",
+      "date": "2027-03-07",
+      "time": "20:45",
+      "venue": "",
+      "location": "Ville d'Anaunia",
+      "description": "Teatro Val di Non | Stagione 2026/2027 | ore 20.45",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/754790",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/754790"
+      ],
+      "source_name": "cultura.trentino.it",
       "is_past": false
     },
     {
