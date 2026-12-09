@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T02:15:28.966571+00:00",
+  "last_updated": "2026-12-09T18:38:39.914590+00:00",
   "count": 355,
   "events": [
     {
@@ -1621,22 +1621,6 @@
       "is_past": false
     },
     {
-      "id": "e5b02781bf92",
-      "title": "Incendi di Wajdi Mouawad",
-      "date": "2026-12-16",
-      "time": "19:30",
-      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
-      "location": "Trento",
-      "description": "Tutte le informazioni sul rinnovo o acquisto Abbonamento 26.27 cliccando qui / Lo spettacolo prevede: scene di violenza, uso di armi, uno sparo, linguaggio esplicito",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/070852-incendi-schiara.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/incendi-di-wajdi-mouawad.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2026/incendi-di-wajdi-mouawad.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
       "id": "fa3639131ac7",
       "title": "Overload",
       "date": "2026-12-16",
@@ -2162,6 +2146,22 @@
         "https://www.cultura.trentino.it/content/view/full/754383"
       ],
       "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "b7958ab791c1",
+      "title": "Avengers: Doomsday",
+      "date": "2026-12-30",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "informazioni, costi e calendario completo in www.artelaghi.it e www.trentinospettacoli.it",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/071076-0445.jpg",
+      "source_url": "https://www.crushsite.it/it/cinema/2026/avengers-doomsday_130683.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/cinema/2026/avengers-doomsday_130683.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
