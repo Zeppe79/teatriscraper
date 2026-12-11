@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-10T20:30:09.473194+00:00",
-  "count": 360,
+  "last_updated": "2026-12-11T21:39:04.662113+00:00",
+  "count": 358,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1060,54 +1060,6 @@
       "is_past": true
     },
     {
-      "id": "7896ddad3be1",
-      "title": "Le voci che restano",
-      "date": "2026-12-10",
-      "time": "18:30",
-      "venue": "",
-      "location": "Trento",
-      "description": "Dire di sé | Corpi, tracce e lavori delle donne tra cura, confini e autodeterminazione | alle 18.30 e alle 21.00 a Spazio Artificio",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/dire-di-se-_slide1_ig-pequod-compagnia2/28226550-1-ita-IT/Dire-di-se-_slide1_IG-Pequod-Compagnia_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/755441",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/755441"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "504478226067",
-      "title": "Tempo orfano",
-      "date": "2026-12-10",
-      "time": "20:30",
-      "venue": "Teatro Comunale di Pergine",
-      "location": "Pergine Valsugana",
-      "description": "Fuoristagione 2026-2027 | Teatro comunale di Pergine | ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/tempoorfano22/28138407-1-ita-IT/tempoorfano2_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/752883",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/752883"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "164f42681e25",
-      "title": "Gioco da ragazzi",
-      "date": "2026-12-10",
-      "time": "20:45",
-      "venue": "Auditorium Polo Scolastico di Cles",
-      "location": "Cles",
-      "description": "Teatro Val di Non | Stagione 2026/2027 | ore 20.45",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/754780",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/754780"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
       "id": "8129f1720730",
       "title": "Foyer della Danza - Lo Schiaccianoci",
       "date": "2026-12-11",
@@ -1452,7 +1404,7 @@
       "venue": "",
       "location": "Predaia",
       "description": "Teatro Val di Non | Stagione 2026/2027 | ore 17.00",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754782",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754782"
@@ -1484,7 +1436,7 @@
       "venue": "Teatro Giacomo Sartori",
       "location": "Ala",
       "description": "Teatro di Ala | Stagione 2026/2027 | ore 18.00",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754641",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754641"
@@ -1516,7 +1468,7 @@
       "venue": "",
       "location": "Mori",
       "description": "ore 20.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/755715",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/755715"
@@ -5683,6 +5635,22 @@
       "source_url": "https://www.cultura.trentino.it/content/view/full/753823",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753823"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "1a5524acbf1f",
+      "title": "Soli. Storia di una madre e del figlio Hikikomori",
+      "date": "2027-03-11",
+      "time": "20:45",
+      "venue": "Auditorium Polo Scolastico di Cles",
+      "location": "Cles",
+      "description": "Teatro Val di Non | Stagione 2026/2027 | ore 20.45",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/754791",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/754791"
       ],
       "source_name": "cultura.trentino.it",
       "is_past": false
