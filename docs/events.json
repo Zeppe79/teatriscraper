@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11T21:39:04.662113+00:00",
-  "count": 358,
+  "last_updated": "2026-12-12T20:20:42.416291+00:00",
+  "count": 356,
   "events": [
     {
       "id": "06d96a048e56",
@@ -160,22 +160,6 @@
         "https://www.teatrodipergine.it/archivio-2013-2014/23-cinema-archivio-2013-2014/45-il-caso-kerenes"
       ],
       "source_name": "teatrodipergine.it",
-      "is_past": true
-    },
-    {
-      "id": "378949ff0dac",
-      "title": "Artedacqua",
-      "date": "2026-05-11",
-      "time": null,
-      "venue": "Teatro di Villazzano",
-      "location": "Trento",
-      "description": "L’acqua è una metafora potentissima e poliedrica che simboleggia vita, morte, amore, tempo, purificazione, memoria, flusso e cambiamento. Artedanza porta in scena lo spettacolo di fine anno. “Artedacqua” un bene prezioso da custodire…. Due repliche: ore 17.00 e ore 20.00",
-      "image_url": "https://www.teatrodivillazzano.it/wp-content/uploads/2026/05/IMG-20260511-WA0002-870x550.jpg",
-      "source_url": "https://www.teatrodivillazzano.it/event/artedacqua/",
-      "source_urls": [
-        "https://www.teatrodivillazzano.it/event/artedacqua/"
-      ],
-      "source_name": "teatrodivillazzano.it",
       "is_past": true
     },
     {
@@ -1060,99 +1044,19 @@
       "is_past": true
     },
     {
-      "id": "8129f1720730",
-      "title": "Foyer della Danza - Lo Schiaccianoci",
-      "date": "2026-12-11",
-      "time": "17:30",
-      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
-      "location": "Trento",
-      "description": "Ingresso libero / Appuntamenti in collaborazione con l'Università di Trento - Dipartimento di Lettere e Filosofia e la Fondazione Museo storico del Trentino",
-      "image_url": null,
-      "source_url": "https://www.crushsite.it/it/incontri/2026/foyer-della-danza-lo-schiaccianoci.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/incontri/2026/foyer-della-danza-lo-schiaccianoci.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "c7227ab6a0d1",
-      "title": "Atomic Tales",
-      "date": "2026-12-11",
-      "time": "20:30",
+      "id": "fbb4f959720a",
+      "title": "Novecento",
+      "date": "2026-12-12",
+      "time": null,
       "venue": "Teatro di Villazzano",
       "location": "Trento",
-      "description": "Teatro di Villazzano - Stagione 2026/2027 | Degusta Teatro | ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/2.-atomic-tales-1130x650/28142398-1-ita-IT/2.-Atomic-tales-1130x650_opengraph.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/753019",
+      "description": "“Non sei fregato veramente finché hai da parte una buona storia, e qualcuno a cui raccontarla.”",
+      "image_url": "https://www.teatrodivillazzano.it/wp-content/uploads/2024/09/3.-Novecento-870x450.jpg",
+      "source_url": "https://www.teatrodivillazzano.it/event/novecento-2/",
       "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/753019"
+        "https://www.teatrodivillazzano.it/event/novecento-2/"
       ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "badc55574f4a",
-      "title": "Le bosìe le g’ha le gambe corte",
-      "date": "2026-12-11",
-      "time": "20:30",
-      "venue": "",
-      "location": "Tre Ville",
-      "description": "ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/755712",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/755712"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "0369d0d24dfd",
-      "title": "La scuola delle mogli",
-      "date": "2026-12-11",
-      "time": "20:30",
-      "venue": "",
-      "location": "Mori",
-      "description": "ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/755711",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/755711"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "1b94aaa4b4e4",
-      "title": "Nomadi - Live Tour 2025/2026",
-      "date": "2026-12-11",
-      "time": "21:00",
-      "venue": "Teatro Auditorium, Via S. Croce, Trento",
-      "location": "Trento",
-      "description": "Informazioni complete e biglietti: https://www.centrosantachiara.it",
-      "image_url": null,
-      "source_url": "https://www.crushsite.it/it/musica/2026/nomadi-live-tour-20252026.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/musica/2026/nomadi-live-tour-20252026.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "0e9bae175c5f",
-      "title": "Vinti'e maju - Paolo Angeli & Tenore Murales di Orgosolo",
-      "date": "2026-12-11",
-      "time": "21:00",
-      "venue": "Teatro SanbàPolis, Via della Malpensada, Trento",
-      "location": "Trento",
-      "description": "VINTI ‘E MAJU unisce la tradizione musicale sarda alla sperimentazione contemporanea, mettendo in dialogo la chitarra sarda preparata di Paolo Angeli e il canto gutturale del Tenore Murales di Orgosolo, espressione di una delle più antiche polivocalità del Mediterraneo. L’incontro nasce dall’assimilazione dei linguaggi tradizionali del Tenore e si apre a improvvisazione, post-rock e jazz d’avanguardia, tra ritmi ancestrali, registrazioni storiche e paesaggi sonori imprevedibili. Il risultato è u",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/070359-rororo.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/vintie-maju-paolo-angeli-tenore-murales-di-orgosolo.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2026/vintie-maju-paolo-angeli-tenore-murales-di-orgosolo.html"
-      ],
-      "source_name": "crushsite.it",
+      "source_name": "teatrodivillazzano.it",
       "is_past": false
     },
     {
@@ -1253,22 +1157,6 @@
       "is_past": false
     },
     {
-      "id": "d0778fab7bb0",
-      "title": "WOYZƏCK di Carlo Massari - Divergenze 26.27",
-      "date": "2026-12-12",
-      "time": "20:30",
-      "venue": "Auditorium Melotti, Corso Bettini, Rovereto (Tn)",
-      "location": "Rovereto",
-      "description": "WOYZƏCK - SOPRA LA CITTÀ BRUCIA TUTTO / Liberamente ispirato al testo di Georg Büchner / Ideazione, Regia e Coreografia Carlo Massari / Con il contributo creativo dellə interpreti / Interpreti Aura Calarco, Sofia Galvan, Stefania Menestrina, Andrea Zinnato / Drammaturgia Sonora Cori e Musica Francesco Leineri / Consulenza Vocale Chiara Osella / Direzione Tecnica e Progetto Luci Alessandro Barbieri / Scene e Costumi Greta Cosenza / In collaborazione con NABA- NuovaAccademia di BelleArti / Struttu",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/070494-3023923.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/woyzck-di-carlo-massari-divergenze-2627.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2026/woyzck-di-carlo-massari-divergenze-2627.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
       "id": "83bb291af105",
       "title": "Sinistra o destra stessa minestra",
       "date": "2026-12-12",
@@ -1314,6 +1202,22 @@
         "https://www.cultura.trentino.it/content/view/full/756348"
       ],
       "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "d0778fab7bb0",
+      "title": "WOYZƏCK di Carlo Massari - Divergenze 26.27",
+      "date": "2026-12-12",
+      "time": "20:45",
+      "venue": "Auditorium Melotti, Corso Bettini, Rovereto (Tn)",
+      "location": "Rovereto",
+      "description": "WOYZƏCK - SOPRA LA CITTÀ BRUCIA TUTTO / Liberamente ispirato al testo di Georg Büchner / Ideazione, Regia e Coreografia Carlo Massari / Con il contributo creativo dellə interpreti / Interpreti Aura Calarco, Sofia Galvan, Stefania Menestrina, Andrea Zinnato / Drammaturgia Sonora Cori e Musica Francesco Leineri / Consulenza Vocale Chiara Osella / Direzione Tecnica e Progetto Luci Alessandro Barbieri / Scene e Costumi Greta Cosenza / In collaborazione con NABA- NuovaAccademia di BelleArti / Struttu",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070494-3023923.jpg",
+      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/woyzck-di-carlo-massari-divergenze-2627.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/danza-teatro/2026/woyzck-di-carlo-massari-divergenze-2627.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -1484,7 +1388,7 @@
       "venue": "Auditorium Santa Chiara - Trento",
       "location": "Trento",
       "description": "ore 21.00",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/sfondo-ocra-4282/28059889-1-ita-IT/sfondo-ocra-428_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/750491",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/750491"
@@ -1516,7 +1420,7 @@
       "venue": "Teatro di Meano",
       "location": "Trento",
       "description": "ore 20.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/natale-meano/28253686-1-ita-IT/Natale-Meano_opengraph.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/756369",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/756369"
@@ -1532,7 +1436,7 @@
       "venue": "Cinema Teatro Comunale di Predazzo",
       "location": "Predazzo",
       "description": "Teatro Fiemme | Stagione 2026/2027 | ore 20.45",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754680",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754680"
@@ -1618,6 +1522,38 @@
         "https://www.cultura.trentino.it/content/view/full/752866"
       ],
       "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "26ee8071bee7",
+      "title": "Spellbound Contemporary Dance - Forma Mentis / Holy Shift",
+      "date": "2026-12-16",
+      "time": "20:30",
+      "venue": "Teatro Zandonai, Rovereto (Tn)",
+      "location": "Rovereto",
+      "description": "Forma Mentis In questa nuova creazione, Jacopo Godani utilizza l’arte della “danza intelligente” come strumento di realizzazione e come mezzo di comunicazione diretta con le nuove generazioni. Holy shift È una dislocazione interiore per un nuovo orientamento, non verso il potere, ma verso la presenza. Non credo che il futuro verrà costruito come un progetto… piuttosto si lascerà riconoscere da chi riesce a restare in ascolto del vuoto, di abitare l’incertezza senza fuggirla, di riconoscere nel c",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/068968-formamentis2.jpg",
+      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/spellbound-contemporary-dance-forma-mentis-holy-shift_129839.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/danza-teatro/2026/spellbound-contemporary-dance-forma-mentis-holy-shift_129839.html"
+      ],
+      "source_name": "crushsite.it",
+      "is_past": false
+    },
+    {
+      "id": "969eda051970",
+      "title": "Cenerentola, una storia italiana - Fabula Saltica",
+      "date": "2026-12-16",
+      "time": "20:30",
+      "venue": "Teatro Comunale, Vipiteno (Bz)",
+      "location": "Vipiteno",
+      "description": "Cenerentola, una storia italiana / coreografie Claudio Ronda / assistente alla coreografia Federica Iacuzzi / musiche Gioachino Rossini e Simone Pizzardo / costumi ed elementi scenici Primo Antonio Petris / assistente Giulia Zuolo / responsabile tecnico Gianluca Quaglio / con Compagnia Fabula Saltica / produzione Associazione Balletto Città di Rovigo Fabula Saltica / in collaborazione con Comune di Rovigo Teatro Sociale / con il contributo di MiC - Ministero della Cultura, Regione del Veneto / d",
+      "image_url": null,
+      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/cenerentola-una-storia-italiana-fabula-saltica.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/danza-teatro/2026/cenerentola-una-storia-italiana-fabula-saltica.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -1730,6 +1666,22 @@
         "https://www.cultura.trentino.it/content/view/full/754642"
       ],
       "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "fb93c3701e98",
+      "title": "Harlem Gospel Choir",
+      "date": "2026-12-18",
+      "time": "21:00",
+      "venue": "Teatro Auditorium, Via S. Croce, Trento",
+      "location": "Trento",
+      "description": "Torna all’Auditorium Santa Chiara di Trento l'Harlem Gospel Choir, il coro gospel più famoso d'America e uno dei più celebri in tutto il mondo. Sinonimo di stile vocale potente, suono glorioso ed energia contagiosa, ha girato il mondo entusiasmando il pubblico con la forza ispiratrice della musica gospel nera. Gli Harlem Gospel Choir si sono esibiti al fianco di superstar come Bono degli U2, Diana Ross, i Gorillaz, Andre Rieu e, più recentemente, Sam Smith, Damon Albarn e Pharrell Williams. Si s",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070558-hgc.jpg",
+      "source_url": "https://www.crushsite.it/it/musica/2026/harlem-gospel-choir.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/musica/2026/harlem-gospel-choir.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -5651,6 +5603,22 @@
       "source_url": "https://www.cultura.trentino.it/content/view/full/754791",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754791"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "cc713a3af1f6",
+      "title": "Kamikaze. Spero vada meglio dell’ultima volta",
+      "date": "2027-03-12",
+      "time": "20:30",
+      "venue": "Teatro di Meano",
+      "location": "Trento",
+      "description": "Stagione professionale | Teatro di Meano | ore 20.30",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/753380",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/753380"
       ],
       "source_name": "cultura.trentino.it",
       "is_past": false
