@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T15:45:18.467451+00:00",
+  "last_updated": "2026-12-16T23:19:14.987688+00:00",
   "count": 347,
   "events": [
     {
@@ -1108,38 +1108,6 @@
       "is_past": false
     },
     {
-      "id": "26ee8071bee7",
-      "title": "Spellbound Contemporary Dance - Forma Mentis / Holy Shift",
-      "date": "2026-12-16",
-      "time": "20:30",
-      "venue": "Teatro Zandonai, Rovereto (Tn)",
-      "location": "Rovereto",
-      "description": "Forma Mentis In questa nuova creazione, Jacopo Godani utilizza l’arte della “danza intelligente” come strumento di realizzazione e come mezzo di comunicazione diretta con le nuove generazioni. Holy shift È una dislocazione interiore per un nuovo orientamento, non verso il potere, ma verso la presenza. Non credo che il futuro verrà costruito come un progetto… piuttosto si lascerà riconoscere da chi riesce a restare in ascolto del vuoto, di abitare l’incertezza senza fuggirla, di riconoscere nel c",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/068968-formamentis2.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/spellbound-contemporary-dance-forma-mentis-holy-shift_129839.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2026/spellbound-contemporary-dance-forma-mentis-holy-shift_129839.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "969eda051970",
-      "title": "Cenerentola, una storia italiana - Fabula Saltica",
-      "date": "2026-12-16",
-      "time": "20:30",
-      "venue": "Teatro Comunale, Vipiteno (Bz)",
-      "location": "Vipiteno",
-      "description": "Cenerentola, una storia italiana / coreografie Claudio Ronda / assistente alla coreografia Federica Iacuzzi / musiche Gioachino Rossini e Simone Pizzardo / costumi ed elementi scenici Primo Antonio Petris / assistente Giulia Zuolo / responsabile tecnico Gianluca Quaglio / con Compagnia Fabula Saltica / produzione Associazione Balletto Città di Rovigo Fabula Saltica / in collaborazione con Comune di Rovigo Teatro Sociale / con il contributo di MiC - Ministero della Cultura, Regione del Veneto / d",
-      "image_url": null,
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/cenerentola-una-storia-italiana-fabula-saltica.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2026/cenerentola-una-storia-italiana-fabula-saltica.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
       "id": "f658a85c7bc1",
       "title": "Una cena d’addio",
       "date": "2026-12-17",
@@ -1604,6 +1572,22 @@
       "is_past": false
     },
     {
+      "id": "ede8ac43fcbd",
+      "title": "Balletto di Siena - Lo Schiaccianoci",
+      "date": "2026-12-22",
+      "time": "20:30",
+      "venue": "Auditorium Melotti, Corso Bettini, Rovereto (Tn)",
+      "location": "Rovereto",
+      "description": "Balletto di Siena - Spettacolo di repertorio classico in II atti / Regia e riallestimento coreografico Marco Batti, dopo M. Petipa / Musica Pëtr Il’ič Čajkovskij / Costumi Jasha Atelier / Scenografie S.I.R.T. S.r.l. / Light design Claudia Tabbì Le vicende della piccola Clara e del suo magico viaggio in un mondo incantato, le celeberrime musiche di Čajkovskij, sono solo alcuni dei motivi del successo di questo capolavoro che da più di cento anni incanta intere platee di spettatori. La produzione ",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/069424-loschiaccianoci-2.jpg",
+      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/balletto-di-siena-lo-schiaccianoci_128645.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/danza-teatro/2026/balletto-di-siena-lo-schiaccianoci_128645.html"
+      ],
+      "source_name": "crushsite.it",
+      "is_past": false
+    },
+    {
       "id": "25f675dd4698",
       "title": "Vita e avventure di Babbo Natale",
       "date": "2026-12-23",
@@ -1617,6 +1601,22 @@
         "https://www.cultura.trentino.it/content/view/full/755910"
       ],
       "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "598107a59b3b",
+      "title": "Rendez-vous",
+      "date": "2026-12-24",
+      "time": "16:00",
+      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
+      "location": "Trento",
+      "description": "È attiva la Tariffa Ridotto Famiglia, valida per ogni componente del gruppo, composto da almeno un adulto e un minorenne, su un acquisto minimo di 2 biglietti",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070581-randez.jpg",
+      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/rendez-vous.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/danza-teatro/2026/rendez-vous.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
