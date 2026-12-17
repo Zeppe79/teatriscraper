@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-16T23:19:14.987688+00:00",
-  "count": 347,
+  "last_updated": "2026-12-17T11:24:54.756814+00:00",
+  "count": 346,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1044,22 +1044,6 @@
       "is_past": true
     },
     {
-      "id": "a4c3a690856a",
-      "title": "Gli Ultimi Orsi Polari",
-      "date": "2026-12-16",
-      "time": "10:15",
-      "venue": "Teatro San Marco",
-      "location": "Trento",
-      "description": "La scuola va a teatro 2026/2027 | ore 10.15\nEVENTO RISERVATO ALLE SCUOLE",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/orsi-polari2/28162485-1-ita-IT/orsi-polari_opengraph.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/753651",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/753651"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
       "id": "cd9dcf331522",
       "title": "Incendi",
       "date": "2026-12-16",
@@ -1073,7 +1057,7 @@
         "https://www.cultura.trentino.it/content/view/full/747767"
       ],
       "source_name": "cultura.trentino.it",
-      "is_past": false
+      "is_past": true
     },
     {
       "id": "e5b02781bf92",
@@ -1089,23 +1073,7 @@
         "https://www.crushsite.it/it/danza-teatro/2026/incendi-di-wajdi-mouawad.html"
       ],
       "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "fa3639131ac7",
-      "title": "Overload",
-      "date": "2026-12-16",
-      "time": "20:30",
-      "venue": "Teatro Comunale di Pergine",
-      "location": "Pergine Valsugana",
-      "description": "Stagione 2026-2027 | Teatro comunale di Pergine | ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/overload22/28137952-1-ita-IT/overload2_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/752866",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/752866"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
+      "is_past": true
     },
     {
       "id": "f658a85c7bc1",
@@ -1483,7 +1451,7 @@
       "venue": "",
       "location": "Trento",
       "description": "ore 20.45",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/sfondo-ocra/27441268-1-ita-IT/sfondo-ocra_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/756449",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/756449"
@@ -1515,7 +1483,7 @@
       "venue": "Teatro Valle dei Laghi di Vezzano",
       "location": "",
       "description": "Vallelaghi - Teatro Valle dei Laghi | Stagione 2026/2027 | ore 20.45",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/753892",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753892"
@@ -5491,6 +5459,22 @@
       "source_url": "https://www.cultura.trentino.it/content/view/full/754359",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754359"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "c8dd079b8e47",
+      "title": "Alfredino. L’Italia in fondo a un pozzo",
+      "date": "2027-03-17",
+      "time": "10:15",
+      "venue": "Teatro San Marco",
+      "location": "Trento",
+      "description": "La scuola va a teatro 2026/2027 | ore 10.15\nRISERVATO ALLE SCUOLE",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/753689",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/753689"
       ],
       "source_name": "cultura.trentino.it",
       "is_past": false
