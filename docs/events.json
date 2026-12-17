@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T11:24:54.756814+00:00",
-  "count": 346,
+  "last_updated": "2026-12-17T20:54:11.750568+00:00",
+  "count": 347,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1460,17 +1460,17 @@
       "is_past": false
     },
     {
-      "id": "fb0a0e80ba47",
+      "id": "5c0b0bd9d71d",
       "title": "Walt Disney, un sogno lungo una vita",
       "date": "2026-12-21",
       "time": "18:00",
-      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
-      "location": "Trento",
+      "venue": "Auditorium Melotti, Corso Bettini, Rovereto (Tn)",
+      "location": "Rovereto",
       "description": "Giancarlo Guarino (direttore d'orchestra), Giulia Galletti (voce solista e autrice), Mattia Inverni (voce solista) e La Piccola Orchestra Lumière Natale a Teatro “Walt Disney, un sogno lungo una vita” è uno spettacolo scritto ed ideato dall’autrice e performer Giulia Galletti che racconta per tappe la storia del creatore di Topolino, attraverso dodici emozionanti video proiezioni in cui è lo stesso Walt a raccontare la sua vita in prima persona, dall’infanzia povera in una fattoria del Missouri,",
       "image_url": "https://www.crushsite.it/upload/images/media/large/070585-roeerore.jpg",
-      "source_url": "https://www.crushsite.it/it/musica/2026walt-disney-un-sogno-lungo-una-vita.html",
+      "source_url": "https://www.crushsite.it/it/musica/2026walt-disney-un-sogno-lungo-una-vita_130933.html",
       "source_urls": [
-        "https://www.crushsite.it/it/musica/2026walt-disney-un-sogno-lungo-una-vita.html"
+        "https://www.crushsite.it/it/musica/2026walt-disney-un-sogno-lungo-una-vita_130933.html"
       ],
       "source_name": "crushsite.it",
       "is_past": false
@@ -1503,6 +1503,22 @@
       "source_url": "https://www.crushsite.it/it/danza-teatro/2026/balletto-di-siena-lo-schiaccianoci.html",
       "source_urls": [
         "https://www.crushsite.it/it/danza-teatro/2026/balletto-di-siena-lo-schiaccianoci.html"
+      ],
+      "source_name": "crushsite.it",
+      "is_past": false
+    },
+    {
+      "id": "8c02fe069662",
+      "title": "Walt Disney, un sogno lungo una vita",
+      "date": "2026-12-22",
+      "time": "18:00",
+      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
+      "location": "Trento",
+      "description": "Giancarlo Guarino (direttore d'orchestra), Giulia Galletti (voce solista e autrice), Mattia Inverni (voce solista) e La Piccola Orchestra Lumière Natale a Teatro “Walt Disney, un sogno lungo una vita” è uno spettacolo scritto ed ideato dall’autrice e performer Giulia Galletti che racconta per tappe la storia del creatore di Topolino, attraverso dodici emozionanti video proiezioni in cui è lo stesso Walt a raccontare la sua vita in prima persona, dall’infanzia povera in una fattoria del Missouri,",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070585-roeerore.jpg",
+      "source_url": "https://www.crushsite.it/it/musica/2026walt-disney-un-sogno-lungo-una-vita.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/musica/2026walt-disney-un-sogno-lungo-una-vita.html"
       ],
       "source_name": "crushsite.it",
       "is_past": false
@@ -1569,22 +1585,6 @@
         "https://www.cultura.trentino.it/content/view/full/755910"
       ],
       "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "598107a59b3b",
-      "title": "Rendez-vous",
-      "date": "2026-12-24",
-      "time": "16:00",
-      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
-      "location": "Trento",
-      "description": "È attiva la Tariffa Ridotto Famiglia, valida per ogni componente del gruppo, composto da almeno un adulto e un minorenne, su un acquisto minimo di 2 biglietti",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/070581-randez.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/rendez-vous.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2026/rendez-vous.html"
-      ],
-      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -1759,6 +1759,22 @@
       "source_url": "https://www.cultura.trentino.it/content/view/full/754383",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754383"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "947aae7164d0",
+      "title": "Amelia sulle tracce della storia",
+      "date": "2026-12-29",
+      "time": "16:00",
+      "venue": "Spazio Archeologico Sotterraneo del Sas",
+      "location": "Trento",
+      "description": "ore 16.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756514",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756514"
       ],
       "source_name": "cultura.trentino.it",
       "is_past": false
