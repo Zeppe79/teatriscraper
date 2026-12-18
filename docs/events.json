@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T20:54:11.750568+00:00",
-  "count": 347,
+  "last_updated": "2026-12-18T10:55:32.563193+00:00",
+  "count": 349,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1076,22 +1076,6 @@
       "is_past": true
     },
     {
-      "id": "f658a85c7bc1",
-      "title": "Una cena d’addio",
-      "date": "2026-12-17",
-      "time": "21:00",
-      "venue": "",
-      "location": "Storo",
-      "description": "Teatro Giudicarie | Stagione 2026/2027 | ore 21.00",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/754325",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/754325"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
       "id": "ea133a205001",
       "title": "Il furto dei regali",
       "date": "2026-12-18",
@@ -1531,7 +1515,7 @@
       "venue": "Teatro di Villazzano",
       "location": "Trento",
       "description": "Teatro di Villazzano - Stagione 2026/2027 | Infanzia   | ore 20.00",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/vil26_27_post_1080x13502-3/28132088-1-ita-IT/Vil26_27_Post_1080x13502-3_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/752717",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/752717"
@@ -5491,6 +5475,54 @@
       "source_url": "https://www.cultura.trentino.it/content/view/full/753689",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753689"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "b939f18fc8f2",
+      "title": "Trip | Nika",
+      "date": "2027-03-18",
+      "time": "10:00",
+      "venue": "Teatro Sanbàpolis",
+      "location": "Trento",
+      "description": "Scappo a Teatro SCUOLE 2026/2027 | ore 10.00 SPETTACOLO RISERVATO ALLE SCUOLE\nil 18 marzo  alle ore 10.00 e il 19 marzo alle ore 9.30  \nil 19 marzo alle ore 10.45",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/751417",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/751417"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "ef5ba1a19dfe",
+      "title": "Vite Binarie",
+      "date": "2027-03-18",
+      "time": "20:30",
+      "venue": "Teatro di Villazzano",
+      "location": "Trento",
+      "description": "Teatro di Villazzano - Stagione 2026/2027 | Degusta Teatro | ore 20.30",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/753022",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/753022"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "4182c1639502",
+      "title": "Pinocchio nel ventre della balena",
+      "date": "2027-03-18",
+      "time": "20:30",
+      "venue": "Cinema Teatro di Cembra Lisignago",
+      "location": "Cembra Lisignago",
+      "description": "Teatro di Cembra - Lisignago | Stagione 2026/2027 | ore 20.30",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/754670",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/754670"
       ],
       "source_name": "cultura.trentino.it",
       "is_past": false
