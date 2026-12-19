@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T20:55:48.526607+00:00",
-  "count": 349,
+  "last_updated": "2026-12-19T10:26:42.900676+00:00",
+  "count": 344,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1076,150 +1076,6 @@
       "is_past": true
     },
     {
-      "id": "ea133a205001",
-      "title": "Il furto dei regali",
-      "date": "2026-12-18",
-      "time": "17:30",
-      "venue": "",
-      "location": "Fierozzo",
-      "description": "Cultura in rete 2026: storie, luoghi e comunità in connessione | ore 17.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/18-dicembre-2026-1/28008879-1-ita-IT/18-dicembre-2026-1_opengraph.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/748738",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/748738"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "84c6aedb1ef5",
-      "title": "Foyer della Prosa - Incendi",
-      "date": "2026-12-18",
-      "time": "17:30",
-      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
-      "location": "Trento",
-      "description": "Appuntamenti in collaborazione con l'Università di Trento - Dipartimento di Lettere e Filosofia e la Fondazione Museo storico del Trentino / Ingresso libero",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/069787-049595.jpg",
-      "source_url": "https://www.crushsite.it/it/incontri/2026/foyer-della-prosa-incendi.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/incontri/2026/foyer-della-prosa-incendi.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "f7c49a8e44a3",
-      "title": "Se ti sposo mi rovino",
-      "date": "2026-12-18",
-      "time": "20:30",
-      "venue": "Teatro di Villazzano",
-      "location": "Trento",
-      "description": "Teatro di Villazzano - Stagione 2026/2027 | Stagione comica   | ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/vil26_27_post_1080x13502-13/28131976-1-ita-IT/Vil26_27_Post_1080x13502-1_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/753001",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/753001"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "81a69a0cd6e3",
-      "title": "L’angelo della storia",
-      "date": "2026-12-18",
-      "time": "20:30",
-      "venue": "Teatro di Meano",
-      "location": "Trento",
-      "description": "Stagione professionale | Teatro di Meano | ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/langelo-della-storia/28153671-1-ita-IT/LAngelo-della-Storia_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/753369",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/753369"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "6fae8ef1893f",
-      "title": "Scrooge e gli spiriti del Natale",
-      "date": "2026-12-18",
-      "time": "20:30",
-      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
-      "location": "Vezzano - Vallelaghi",
-      "description": "informazioni, costi e calendario completo in www.artelaghi.it e www.trentinospettacoli.it",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/070374-0494345.jpg",
-      "source_url": "https://www.crushsite.it/it/cinema/2026/scrooge-e-gli-spiriti-del-natale_129431_129546_129849_129855_129955_130105_130150_130169_130541.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/cinema/2026/scrooge-e-gli-spiriti-del-natale_129431_129546_129849_129855_129955_130105_130150_130169_130541.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "e35115f66fa2",
-      "title": "Spellbound Contemporary Dance - Forma Mentis / Holy Shift",
-      "date": "2026-12-18",
-      "time": "20:30",
-      "venue": "Teatro Comunale, Piazza Garibaldi 5/g, Pergine Valsugana (Tn)",
-      "location": "Pergine Valsugana",
-      "description": "FORMA MENTIS Coreografia, art direction, luci, costumi Jacopo Godani / Interpreti Maria Cossu, Giuliana Mele, Lorenzo Beneventano, Alessandro Piergentili, Anita Bonavida, Marco Prete, Martina Staltari, Miriam Raffone, Filippo Arlenghi / Musica originale Ulrich Müller / Musica dal vivo Alfonso Risoli / Assistente alle coreografie Vincenzo De Rosa / Una produzione Spellbound Danza Forma mentis celebra il talento di giovani danzatori attraverso la “danza intelligente” di Jacopo Godani, trasformando",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/068968-formamentis2.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/spellbound-contemporary-dance-forma-mentis-holy-shift.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2026/spellbound-contemporary-dance-forma-mentis-holy-shift.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "2a636ddd462d",
-      "title": "Ostinata, con brio",
-      "date": "2026-12-18",
-      "time": "20:45",
-      "venue": "",
-      "location": "Garniga Terme",
-      "description": "Teatro di Garniga | Stagione 2026/2027 | ore 20.45",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/755909",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/755909"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "5cc7d37cb96a",
-      "title": "Arrivato a questo punto",
-      "date": "2026-12-18",
-      "time": "21:00",
-      "venue": "Teatro Giacomo Sartori",
-      "location": "Ala",
-      "description": "Teatro di Ala | Stagione 2026/2027 | ore 21.00",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/754642",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/754642"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "fb93c3701e98",
-      "title": "Harlem Gospel Choir",
-      "date": "2026-12-18",
-      "time": "21:00",
-      "venue": "Teatro Auditorium, Via S. Croce, Trento",
-      "location": "Trento",
-      "description": "Torna all’Auditorium Santa Chiara di Trento l'Harlem Gospel Choir, il coro gospel più famoso d'America e uno dei più celebri in tutto il mondo. Sinonimo di stile vocale potente, suono glorioso ed energia contagiosa, ha girato il mondo entusiasmando il pubblico con la forza ispiratrice della musica gospel nera. Gli Harlem Gospel Choir si sono esibiti al fianco di superstar come Bono degli U2, Diana Ross, i Gorillaz, Andre Rieu e, più recentemente, Sam Smith, Damon Albarn e Pharrell Williams. Si s",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/070558-hgc.jpg",
-      "source_url": "https://www.crushsite.it/it/musica/2026/harlem-gospel-choir.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/musica/2026/harlem-gospel-choir.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
       "id": "16e0e73416eb",
       "title": "Il teatro allunga la tua notte – IX Edizione",
       "date": "2026-12-19",
@@ -1563,12 +1419,28 @@
       "venue": "",
       "location": "Garniga Terme",
       "description": "Teatro di Garniga | Stagione 2026/2027 | ore 17.00",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/755910",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/755910"
       ],
       "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "598107a59b3b",
+      "title": "Rendez-vous",
+      "date": "2026-12-24",
+      "time": "16:00",
+      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
+      "location": "Trento",
+      "description": "È attiva la Tariffa Ridotto Famiglia, valida per ogni componente del gruppo, composto da almeno un adulto e un minorenne, su un acquisto minimo di 2 biglietti",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070581-randez.jpg",
+      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/rendez-vous.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/danza-teatro/2026/rendez-vous.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -1579,7 +1451,7 @@
       "venue": "",
       "location": "Roverè della Luna",
       "description": "ore 20.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/755719",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/755719"
@@ -1595,7 +1467,7 @@
       "venue": "Teatro San Marco",
       "location": "Trento",
       "description": "La famiglia va a teatro 2026/2027 | ore 15.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/fvat-una-renna-alla-vecchia-fattoria-1/28187384-1-ita-IT/FVAT-una-renna-alla-vecchia-fattoria-1_opengraph.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754381",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754381"
@@ -1611,12 +1483,28 @@
       "venue": "",
       "location": "Valfloriana",
       "description": "ore 16.00",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754429",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754429"
       ],
       "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "9c4064767820",
+      "title": "Federazione dei Corpi Bandistici della Provincia di Trento in \"Gemme\"",
+      "date": "2026-12-26",
+      "time": "18:00",
+      "venue": "Teatro Auditorium, Via S. Croce, Trento",
+      "location": "Trento",
+      "description": "Banda Rappresentativa della Federazione dei Corpi Bandistici della Provincia di Trento / Direttore Marco Bazzoli / Con la straordinaria partecipazione di Loredana Cont Con «Gemme» la Banda Rappresentativa della Federazione dei Corpi Bandistici del Trentino celebra la ripresa della propria attività. Apre la serata l'«Inno alla Federazione» di Claudio Dorigato, felice auspicio per questo nuovo percorso. Il programma è un viaggio tra le diverse anime del repertorio bandistico: la grande trascrizion",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/071168-re34.jpg",
+      "source_url": "https://www.crushsite.it/it/musica/2026/federazione-dei-corpi-bandistici-della-provincia-di-trento-in-gemme.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/musica/2026/federazione-dei-corpi-bandistici-della-provincia-di-trento-in-gemme.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -1649,6 +1537,22 @@
         "https://www.cultura.trentino.it/content/view/full/754354"
       ],
       "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "4d4039e1b5ce",
+      "title": "Scrooge. Non è mai troppo tardi - PerpetuoMobileTeatro",
+      "date": "2026-12-27",
+      "time": "16:00",
+      "venue": "Teatro Auditorium, Via S. Croce, Trento",
+      "location": "Trento",
+      "description": "Tratto dal racconto A Christmas Carol di Charles Dickens / Creazione collettiva PerpetuoMobileTeatro / Interpreti Marco Cupellari, Brita Kleindienst, David Labanca / Musiche originali Dario Miranda / Maschere Sara Bocchini, Brita Kleindienst / Disegno luci Raphael Vuilleumier / Scenografia PerpetuoMobileTeatro / Foto L. Palmieri, É. Genoud, E. Amici / Produzione PerpetuoMobileTeatro / Sostenuta da Fondation Ernst Göhner, Jürg-George Bürki Stiftung, Accademia e Teatro Dimitri / Durata: 60 min / E",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/071292-04949343.jpg",
+      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/scrooge-non-e-mai-troppo-tardi-perpetuomobileteatro.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/danza-teatro/2026/scrooge-non-e-mai-troppo-tardi-perpetuomobileteatro.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -1691,7 +1595,7 @@
       "venue": "",
       "location": "Sant'Orsola Terme",
       "description": "Cultura in rete 2026: storie, luoghi e comunità in connessione | ore 17.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/27-dicembre-2026-002-1/28020170-1-ita-IT/27-dicembre-2026-002-1_opengraph.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/749038",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/749038"
@@ -1729,6 +1633,22 @@
         "https://www.cultura.trentino.it/content/view/full/755720"
       ],
       "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "9aafb2ad3b60",
+      "title": "\"Grazie\" del Collettivo Clochart",
+      "date": "2026-12-28",
+      "time": "20:30",
+      "venue": "Teatro Comunale, Civezzano (Tn)",
+      "location": "Civezzano",
+      "description": "Produzione del Collettivo Clochart Aps / Con il contributo di: Regione Autonoma Trentino Alto Adige- Provincia Autonoma di Trento-Comune di Rovereto / Regia e drammaturgia: Michele Comite / Coreografie di Hillary Anghileri / Durata  55 minuti / Con Stefania Favero - Emma Campostrini / Spettacolo di TeatroDanza GRAZIE è un rito poetico che celebra la gratitudine come atto rivoluzionario: un gesto semplice e potente, capace di riconnettere le persone alla propria umanità, agli altri e al mondo che",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/071253-012.jpg",
+      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/grazie-del-collettivo-clochart.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/danza-teatro/2026/grazie-del-collettivo-clochart.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
