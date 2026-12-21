@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T12:32:21.331706+00:00",
+  "last_updated": "2026-12-21T23:23:59.938915+00:00",
   "count": 339,
   "events": [
     {
@@ -1044,22 +1044,6 @@
       "is_past": true
     },
     {
-      "id": "5c0b0bd9d71d",
-      "title": "Walt Disney, un sogno lungo una vita",
-      "date": "2026-12-21",
-      "time": "18:00",
-      "venue": "Auditorium Melotti, Corso Bettini, Rovereto (Tn)",
-      "location": "Rovereto",
-      "description": "Giancarlo Guarino (direttore d'orchestra), Giulia Galletti (voce solista e autrice), Mattia Inverni (voce solista) e La Piccola Orchestra Lumière Natale a Teatro “Walt Disney, un sogno lungo una vita” è uno spettacolo scritto ed ideato dall’autrice e performer Giulia Galletti che racconta per tappe la storia del creatore di Topolino, attraverso dodici emozionanti video proiezioni in cui è lo stesso Walt a raccontare la sua vita in prima persona, dall’infanzia povera in una fattoria del Missouri,",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/070585-roeerore.jpg",
-      "source_url": "https://www.crushsite.it/it/musica/2026walt-disney-un-sogno-lungo-una-vita_130933.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/musica/2026walt-disney-un-sogno-lungo-una-vita_130933.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
       "id": "ac8275d99ba1",
       "title": "Lo Schiaccianoci",
       "date": "2026-12-21",
@@ -1073,22 +1057,6 @@
         "https://www.cultura.trentino.it/content/view/full/753892"
       ],
       "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "d6a60c214ed1",
-      "title": "Balletto di Siena - Lo Schiaccianoci",
-      "date": "2026-12-21",
-      "time": "20:45",
-      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
-      "location": "Vezzano - Vallelaghi",
-      "description": "Balletto di Siena - Spettacolo di repertorio classico in II atti / Regia e riallestimento coreografico Marco Batti, dopo M. Petipa / Musica Pëtr Il’ič Čajkovskij / Costumi Jasha Atelier / Scenografie S.I.R.T. S.r.l. / Light design Claudia Tabbì Le vicende della piccola Clara e del suo magico viaggio in un mondo incantato, le celeberrime musiche di Čajkovskij, sono solo alcuni dei motivi del successo di questo capolavoro che da più di cento anni incanta intere platee di spettatori. La produzione ",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/069424-loschiaccianoci-2.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/balletto-di-siena-lo-schiaccianoci.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2026/balletto-di-siena-lo-schiaccianoci.html"
-      ],
-      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -1617,6 +1585,38 @@
         "https://www.teatrodipergine.it/danza/2965-cosmos-danza"
       ],
       "source_name": "teatrodipergine.it",
+      "is_past": false
+    },
+    {
+      "id": "abd1a6932028",
+      "title": "Cosmos",
+      "date": "2027-01-05",
+      "time": "20:30",
+      "venue": "Teatro Comunale, Piazza Garibaldi 5/g, Pergine Valsugana (Tn)",
+      "location": "Pergine Valsugana",
+      "description": "Direttore artistico e coreografo Anthony Heinl / Co- direttrice artistica e coreografa Nadessja Casavecchia Light Designer e Direttore Tecnico Adriano Pisi / Direttori di Palco Daniele Martini e Tommaso Contu / Laser Effects Simone Sparky / Costumi Daniela Molinini / Management Live Arts Management Danza eVolution dance theater accompagna lo spettatore in un viaggio attraverso luoghi sconosciuti, in cui scienza e comprensione cedono il passo all’immaginazione. In caduta libera fra immensità e so",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/068969-cosmos2.jpg",
+      "source_url": "https://www.crushsite.it/it/danza-teatro/2027/cosmos_130886.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/danza-teatro/2027/cosmos_130886.html"
+      ],
+      "source_name": "crushsite.it",
+      "is_past": false
+    },
+    {
+      "id": "2a712d8931fd",
+      "title": "Album di vaniglia. Ovvero: la vera storia della Befana - Teatro Bandito",
+      "date": "2027-01-06",
+      "time": "16:00",
+      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
+      "location": "Trento",
+      "description": "Teatro Bandito / ALBUM DI VANIGLIA. Ovvero: la vera storia della Befana / Di Francesca Zoccarato / Con Cristina Liporato e Francesca Zoccarato / Regia Dadde Visconti / Musiche originali Marco Pagani e Andrea Ruberti / Arrangiamenti Marco Pagani / Scenografie Alessandro Aresu / Costumi Mirella Salvischiani / Produzione Teatro Bandito Scappo a teatro Le Sorelle Vaniglia aprono le porte del loro laboratorio di pasticceria e invitano grandi e piccoli a scoprire una storia profumata di dolci, ricette",
+      "image_url": null,
+      "source_url": "https://www.crushsite.it/it/danza-teatro/2027/album-di-vaniglia-ovvero-la-vera-storia-della-befana-teatro-bandito.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/danza-teatro/2027/album-di-vaniglia-ovvero-la-vera-storia-della-befana-teatro-bandito.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
