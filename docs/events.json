@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T23:23:59.938915+00:00",
-  "count": 339,
+  "last_updated": "2026-12-22T12:22:25.351668+00:00",
+  "count": 340,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1044,22 +1044,6 @@
       "is_past": true
     },
     {
-      "id": "ac8275d99ba1",
-      "title": "Lo Schiaccianoci",
-      "date": "2026-12-21",
-      "time": "20:45",
-      "venue": "Teatro Valle dei Laghi di Vezzano",
-      "location": "",
-      "description": "Vallelaghi - Teatro Valle dei Laghi | Stagione 2026/2027 | ore 20.45",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/753892",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/753892"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
       "id": "8c02fe069662",
       "title": "Walt Disney, un sogno lungo una vita",
       "date": "2026-12-22",
@@ -1121,6 +1105,22 @@
         "https://www.crushsite.it/it/danza-teatro/2026/balletto-di-siena-lo-schiaccianoci_128645.html"
       ],
       "source_name": "crushsite.it",
+      "is_past": false
+    },
+    {
+      "id": "7b223d6ca4cb",
+      "title": "Riccardo Tesi | Quartetto Elastico",
+      "date": "2026-12-22",
+      "time": "21:00",
+      "venue": "Teatro Valle dei Laghi di Vezzano",
+      "location": "",
+      "description": "ore 21.00",
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/7_2-1-artelaghi/28257025-1-ita-IT/7_2-1-ArteLaghi_opengraph.jpg",
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756541",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756541"
+      ],
+      "source_name": "cultura.trentino.it",
       "is_past": false
     },
     {
@@ -5379,6 +5379,22 @@
       "source_url": "https://www.cultura.trentino.it/content/view/full/753816",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753816"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "f40ff780e494",
+      "title": "Ma che razza di Otello? – Rapsodia per arpa e attrice alla riscoperta dell’Otello verdiano",
+      "date": "2027-03-22",
+      "time": "21:00",
+      "venue": "Cinema Teatro San Pietro",
+      "location": "Mezzolombardo",
+      "description": "Teatro di Mezzolombardo | Stagione 2026/2027 | ore 21.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/753824",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/753824"
       ],
       "source_name": "cultura.trentino.it",
       "is_past": false
