@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T12:22:25.351668+00:00",
-  "count": 340,
+  "last_updated": "2026-12-22T21:47:41.601696+00:00",
+  "count": 342,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1668,6 +1668,38 @@
       "is_past": false
     },
     {
+      "id": "ed713fa64b3a",
+      "title": "Elias Nardi Project",
+      "date": "2027-01-08",
+      "time": "18:30",
+      "venue": "Teatro Lux",
+      "location": "Pergine Valsugana",
+      "description": "Generi Misti",
+      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/eliasnardi.jpg",
+      "source_url": "https://www.teatrodipergine.it/component/content/article/119-archivio/archivio-2026-2027/musica-2026-2027/3046-elias-nardi-project-generi-misti",
+      "source_urls": [
+        "https://www.teatrodipergine.it/component/content/article/119-archivio/archivio-2026-2027/musica-2026-2027/3046-elias-nardi-project-generi-misti"
+      ],
+      "source_name": "teatrodipergine.it",
+      "is_past": false
+    },
+    {
+      "id": "afa9f10ecc45",
+      "title": "The Debut – La grande occasione",
+      "date": "2027-01-08",
+      "time": "20:30",
+      "venue": "Teatro Lux",
+      "location": "Pergine Valsugana",
+      "description": "Teatro di Pergine",
+      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Cinema/thedebut1.jpg",
+      "source_url": "https://www.teatrodipergine.it/cinema/3039-the-debut-la-grande-occasione",
+      "source_urls": [
+        "https://www.teatrodipergine.it/cinema/3039-the-debut-la-grande-occasione"
+      ],
+      "source_name": "teatrodipergine.it",
+      "is_past": false
+    },
+    {
       "id": "307c365ce8f4",
       "title": "Un carretto di storie: cappuccetto rosso",
       "date": "2027-01-09",
@@ -1828,6 +1860,22 @@
       "is_past": false
     },
     {
+      "id": "689ca9e1e832",
+      "title": "Il gatto col cappello",
+      "date": "2027-01-10",
+      "time": "16:00",
+      "venue": "Teatro Lux",
+      "location": "Pergine Valsugana",
+      "description": "Teatro di Pergine",
+      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Cinema/ilgattocolcappello1.jpg",
+      "source_url": "https://www.teatrodipergine.it/cinema/3044-il-gatto-col-cappello",
+      "source_urls": [
+        "https://www.teatrodipergine.it/cinema/3044-il-gatto-col-cappello"
+      ],
+      "source_name": "teatrodipergine.it",
+      "is_past": false
+    },
+    {
       "id": "ec34156448cf",
       "title": "Vento dall’est",
       "date": "2027-01-10",
@@ -1857,6 +1905,22 @@
         "https://www.cultura.trentino.it/content/view/full/755735"
       ],
       "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "3edc7858e960",
+      "title": "The Debut – La grande occasione",
+      "date": "2027-01-10",
+      "time": "20:00",
+      "venue": "Teatro Lux",
+      "location": "Pergine Valsugana",
+      "description": "Teatro di Pergine",
+      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Cinema/thedebut1.jpg",
+      "source_url": "https://www.teatrodipergine.it/cinema/3039-the-debut-la-grande-occasione",
+      "source_urls": [
+        "https://www.teatrodipergine.it/cinema/3039-the-debut-la-grande-occasione"
+      ],
+      "source_name": "teatrodipergine.it",
       "is_past": false
     },
     {
@@ -1972,6 +2036,22 @@
       "is_past": false
     },
     {
+      "id": "17be345afe17",
+      "title": "Cambiare l'acqua ai fiori",
+      "date": "2027-01-15",
+      "time": "20:30",
+      "venue": "Teatro Lux",
+      "location": "Pergine Valsugana",
+      "description": "Teatro di Pergine",
+      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Cinema/cambiarelacquaaifiori1.jpg",
+      "source_url": "https://www.teatrodipergine.it/cinema/3041-cambiare-l-acqua-ai-fiori",
+      "source_urls": [
+        "https://www.teatrodipergine.it/cinema/3041-cambiare-l-acqua-ai-fiori"
+      ],
+      "source_name": "teatrodipergine.it",
+      "is_past": false
+    },
+    {
       "id": "4b0d63423aa3",
       "title": "Gioco pericoloso",
       "date": "2027-01-15",
@@ -2001,6 +2081,22 @@
         "https://www.cultura.trentino.it/content/view/full/754783"
       ],
       "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "7291591c6a76",
+      "title": "Cambiare l'acqua ai fiori",
+      "date": "2027-01-16",
+      "time": "15:00",
+      "venue": "Teatro Lux",
+      "location": "Pergine Valsugana",
+      "description": "Teatro di Pergine",
+      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Cinema/cambiarelacquaaifiori1.jpg",
+      "source_url": "https://www.teatrodipergine.it/cinema/3041-cambiare-l-acqua-ai-fiori",
+      "source_urls": [
+        "https://www.teatrodipergine.it/cinema/3041-cambiare-l-acqua-ai-fiori"
+      ],
+      "source_name": "teatrodipergine.it",
       "is_past": false
     },
     {
@@ -2388,6 +2484,22 @@
       "is_past": false
     },
     {
+      "id": "1026312d605f",
+      "title": "Cambiare l'acqua ai fiori",
+      "date": "2027-01-17",
+      "time": "20:00",
+      "venue": "Teatro Lux",
+      "location": "Pergine Valsugana",
+      "description": "Teatro di Pergine",
+      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Cinema/cambiarelacquaaifiori1.jpg",
+      "source_url": "https://www.teatrodipergine.it/cinema/3041-cambiare-l-acqua-ai-fiori",
+      "source_urls": [
+        "https://www.teatrodipergine.it/cinema/3041-cambiare-l-acqua-ai-fiori"
+      ],
+      "source_name": "teatrodipergine.it",
+      "is_past": false
+    },
+    {
       "id": "76f4adb326cd",
       "title": "Canzoni, la vita",
       "date": "2027-01-17",
@@ -2468,22 +2580,6 @@
       "is_past": false
     },
     {
-      "id": "6d1e9dcd602d",
-      "title": "Tape. La registrazione",
-      "date": "2027-01-20",
-      "time": "20:30",
-      "venue": "Teatro Lux",
-      "location": "Pergine Valsugana",
-      "description": "Stagione Teatrale",
-      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/tape1.jpg",
-      "source_url": "https://www.teatrodipergine.it/teatro/2962-tape-la-registrazione",
-      "source_urls": [
-        "https://www.teatrodipergine.it/teatro/2962-tape-la-registrazione"
-      ],
-      "source_name": "teatrodipergine.it",
-      "is_past": false
-    },
-    {
       "id": "34ea032204a9",
       "title": "La scommessa – dramma ridicolo in due atti",
       "date": "2027-01-20",
@@ -2500,22 +2596,6 @@
       "is_past": false
     },
     {
-      "id": "3dd0af497f3f",
-      "title": "Tape. La registrazione",
-      "date": "2027-01-21",
-      "time": "20:30",
-      "venue": "Teatro Lux",
-      "location": "Pergine Valsugana",
-      "description": "Stagione Teatrale",
-      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/tape1.jpg",
-      "source_url": "https://www.teatrodipergine.it/teatro/2962-tape-la-registrazione",
-      "source_urls": [
-        "https://www.teatrodipergine.it/teatro/2962-tape-la-registrazione"
-      ],
-      "source_name": "teatrodipergine.it",
-      "is_past": false
-    },
-    {
       "id": "dbfc3b3fe2d5",
       "title": "Storie da mangiare",
       "date": "2027-01-22",
@@ -2529,22 +2609,6 @@
         "https://www.cultura.trentino.it/content/view/full/753657"
       ],
       "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "5660b2893eab",
-      "title": "Pino Nuvola",
-      "date": "2027-01-22",
-      "time": "18:30",
-      "venue": "Teatro Lux",
-      "location": "Pergine Valsugana",
-      "description": "Generi Misti",
-      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/pinonuvola1.jpg",
-      "source_url": "https://www.teatrodipergine.it/musica/3026-pino-nuvola-generi-misti",
-      "source_urls": [
-        "https://www.teatrodipergine.it/musica/3026-pino-nuvola-generi-misti"
-      ],
-      "source_name": "teatrodipergine.it",
       "is_past": false
     },
     {
@@ -2593,22 +2657,6 @@
         "https://www.crushsite.it/it/musica/2026/riccardo-tesi-quartetto-elastico-paesaggi-sonori.html"
       ],
       "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "1ff10b1325af",
-      "title": "Rockstar - Vasco Tribute Band",
-      "date": "2027-01-23",
-      "time": null,
-      "venue": "Teatro Lux",
-      "location": "Pergine Valsugana",
-      "description": "Altri eventi",
-      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Eventi/rockstar1.jpg",
-      "source_url": "https://www.teatrodipergine.it/eventi/2987-rockstar-vasco-tribute-band",
-      "source_urls": [
-        "https://www.teatrodipergine.it/eventi/2987-rockstar-vasco-tribute-band"
-      ],
-      "source_name": "teatrodipergine.it",
       "is_past": false
     },
     {
@@ -3121,22 +3169,6 @@
         "https://www.cultura.trentino.it/content/view/full/755971"
       ],
       "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "9e3ff58ec08e",
-      "title": "Kohlhaas",
-      "date": "2027-01-30",
-      "time": "20:30",
-      "venue": "Teatro Lux",
-      "location": "Pergine Valsugana",
-      "description": "Fuoristagione",
-      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/kohlhaas1.jpg",
-      "source_url": "https://www.teatrodipergine.it/teatro/2958-kohlhaas-fuoristagione",
-      "source_urls": [
-        "https://www.teatrodipergine.it/teatro/2958-kohlhaas-fuoristagione"
-      ],
-      "source_name": "teatrodipergine.it",
       "is_past": false
     },
     {
