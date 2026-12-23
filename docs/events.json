@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T21:47:41.601696+00:00",
-  "count": 342,
+  "last_updated": "2026-12-23T11:58:00.260762+00:00",
+  "count": 343,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1044,86 +1044,6 @@
       "is_past": true
     },
     {
-      "id": "8c02fe069662",
-      "title": "Walt Disney, un sogno lungo una vita",
-      "date": "2026-12-22",
-      "time": "18:00",
-      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
-      "location": "Trento",
-      "description": "Giancarlo Guarino (direttore d'orchestra), Giulia Galletti (voce solista e autrice), Mattia Inverni (voce solista) e La Piccola Orchestra Lumière Natale a Teatro “Walt Disney, un sogno lungo una vita” è uno spettacolo scritto ed ideato dall’autrice e performer Giulia Galletti che racconta per tappe la storia del creatore di Topolino, attraverso dodici emozionanti video proiezioni in cui è lo stesso Walt a raccontare la sua vita in prima persona, dall’infanzia povera in una fattoria del Missouri,",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/070585-roeerore.jpg",
-      "source_url": "https://www.crushsite.it/it/musica/2026walt-disney-un-sogno-lungo-una-vita.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/musica/2026walt-disney-un-sogno-lungo-una-vita.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "612ca40b87fa",
-      "title": "Fill e Foll raccontano Cappuccetto Rosso",
-      "date": "2026-12-22",
-      "time": "20:00",
-      "venue": "Teatro di Villazzano",
-      "location": "Trento",
-      "description": "Teatro di Villazzano - Stagione 2026/2027 | Infanzia   | ore 20.00",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/vil26_27_post_1080x13502-3/28132088-1-ita-IT/Vil26_27_Post_1080x13502-3_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/752717",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/752717"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "2b6e3366b94e",
-      "title": "Romeo e Giulietta - Balletto di Mosca - Russian Classical Ballet",
-      "date": "2026-12-22",
-      "time": "20:30",
-      "venue": "Teatro Comunale, Piazza Verdi, Bolzano",
-      "location": "Bolzano",
-      "description": "Balletto di Mosca - Russian Classical Ballet / ROMEO E GIULIETTA / Balletto in due atti su musica di / Ballett in zwei Akten zur Musik von Sergej Prokof’ev / Coreografie di / Choreografie Leonid Lavrovsky / Direzione Artistica / Künstlerische Leitung Evgeniya Bespalova / Compagnia / Compagnie Russian Classical Ballet / Uno spettacolo di / eine Produktion Futura Produzioni Romeo e Giulietta è uno dei più grandi capolavori del balletto classico, una storia d’amore senza tempo che unisce passione, ",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/070583-rom.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/romeo-e-giulietta-balletto-di-mosca-russian-classical-ballet.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2026/romeo-e-giulietta-balletto-di-mosca-russian-classical-ballet.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "ede8ac43fcbd",
-      "title": "Balletto di Siena - Lo Schiaccianoci",
-      "date": "2026-12-22",
-      "time": "20:30",
-      "venue": "Auditorium Melotti, Corso Bettini, Rovereto (Tn)",
-      "location": "Rovereto",
-      "description": "Balletto di Siena - Spettacolo di repertorio classico in II atti / Regia e riallestimento coreografico Marco Batti, dopo M. Petipa / Musica Pëtr Il’ič Čajkovskij / Costumi Jasha Atelier / Scenografie S.I.R.T. S.r.l. / Light design Claudia Tabbì Le vicende della piccola Clara e del suo magico viaggio in un mondo incantato, le celeberrime musiche di Čajkovskij, sono solo alcuni dei motivi del successo di questo capolavoro che da più di cento anni incanta intere platee di spettatori. La produzione ",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/069424-loschiaccianoci-2.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/balletto-di-siena-lo-schiaccianoci_128645.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2026/balletto-di-siena-lo-schiaccianoci_128645.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "7b223d6ca4cb",
-      "title": "Riccardo Tesi | Quartetto Elastico",
-      "date": "2026-12-22",
-      "time": "21:00",
-      "venue": "Teatro Valle dei Laghi di Vezzano",
-      "location": "",
-      "description": "ore 21.00",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/7_2-1-artelaghi/28257025-1-ita-IT/7_2-1-ArteLaghi_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/756541",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/756541"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
       "id": "25f675dd4698",
       "title": "Vita e avventure di Babbo Natale",
       "date": "2026-12-23",
@@ -1243,7 +1163,7 @@
       "venue": "Auditorium Comunale di Lavis",
       "location": "Lavis",
       "description": "Teatro di Lavis | Stagione 2026/2027 | ore 16.00",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/rosielea-christmas-1073705_1920/28257264-1-ita-IT/rosielea-christmas-1073705_1920_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754354",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754354"
@@ -1588,6 +1508,22 @@
       "is_past": false
     },
     {
+      "id": "c7687142fdc0",
+      "title": "Bentornati al sud",
+      "date": "2027-01-05",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "informazioni, costi e calendario completo in www.artelaghi.it e www.trentinospettacoli.it",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/071075-04040404.jpg",
+      "source_url": "https://www.crushsite.it/it/cinema/2027/bentornati-al-sud.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/cinema/2027/bentornati-al-sud.html"
+      ],
+      "source_name": "crushsite.it",
+      "is_past": false
+    },
+    {
       "id": "abd1a6932028",
       "title": "Cosmos",
       "date": "2027-01-05",
@@ -1599,22 +1535,6 @@
       "source_url": "https://www.crushsite.it/it/danza-teatro/2027/cosmos_130886.html",
       "source_urls": [
         "https://www.crushsite.it/it/danza-teatro/2027/cosmos_130886.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "2a712d8931fd",
-      "title": "Album di vaniglia. Ovvero: la vera storia della Befana - Teatro Bandito",
-      "date": "2027-01-06",
-      "time": "16:00",
-      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
-      "location": "Trento",
-      "description": "Teatro Bandito / ALBUM DI VANIGLIA. Ovvero: la vera storia della Befana / Di Francesca Zoccarato / Con Cristina Liporato e Francesca Zoccarato / Regia Dadde Visconti / Musiche originali Marco Pagani e Andrea Ruberti / Arrangiamenti Marco Pagani / Scenografie Alessandro Aresu / Costumi Mirella Salvischiani / Produzione Teatro Bandito Scappo a teatro Le Sorelle Vaniglia aprono le porte del loro laboratorio di pasticceria e invitano grandi e piccoli a scoprire una storia profumata di dolci, ricette",
-      "image_url": null,
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2027/album-di-vaniglia-ovvero-la-vera-storia-della-befana-teatro-bandito.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2027/album-di-vaniglia-ovvero-la-vera-storia-della-befana-teatro-bandito.html"
       ],
       "source_name": "crushsite.it",
       "is_past": false
@@ -1676,9 +1596,9 @@
       "location": "Pergine Valsugana",
       "description": "Generi Misti",
       "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/eliasnardi.jpg",
-      "source_url": "https://www.teatrodipergine.it/component/content/article/119-archivio/archivio-2026-2027/musica-2026-2027/3046-elias-nardi-project-generi-misti",
+      "source_url": "https://www.teatrodipergine.it/musica/3046-elias-nardi-project-generi-misti",
       "source_urls": [
-        "https://www.teatrodipergine.it/component/content/article/119-archivio/archivio-2026-2027/musica-2026-2027/3046-elias-nardi-project-generi-misti"
+        "https://www.teatrodipergine.it/musica/3046-elias-nardi-project-generi-misti"
       ],
       "source_name": "teatrodipergine.it",
       "is_past": false
@@ -1697,6 +1617,22 @@
         "https://www.teatrodipergine.it/cinema/3039-the-debut-la-grande-occasione"
       ],
       "source_name": "teatrodipergine.it",
+      "is_past": false
+    },
+    {
+      "id": "f7ec9346922c",
+      "title": "Succederà questa notte",
+      "date": "2027-01-08",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "informazioni, costi e calendario completo in www.artelaghi.it e www.trentinospettacoli.it",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070836-403943.jpg",
+      "source_url": "https://www.crushsite.it/it/cinema/2027/succedera-questa-notte.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/cinema/2027/succedera-questa-notte.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -1771,7 +1707,7 @@
       "venue": "",
       "location": "Zambana",
       "description": "ore 20.45",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/tenda-teatro-pixabay-ulma93/28093753-1-ita-IT/tenda-teatro-Pixabay-ulma93_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/751581",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/751581"
@@ -1787,7 +1723,7 @@
       "venue": "",
       "location": "Castel Ivano",
       "description": "ore 20.45",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/753407",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753407"
@@ -1892,6 +1828,22 @@
       "is_past": false
     },
     {
+      "id": "522c18894d4d",
+      "title": "Avengers: Doomsday",
+      "date": "2027-01-10",
+      "time": "17:00",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "informazioni, costi e calendario completo in www.artelaghi.it e www.trentinospettacoli.it",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/071076-0445.jpg",
+      "source_url": "https://www.crushsite.it/it/cinema/2026/avengers-doomsday_130683_131123.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/cinema/2026/avengers-doomsday_130683_131123.html"
+      ],
+      "source_name": "crushsite.it",
+      "is_past": false
+    },
+    {
       "id": "152516012945",
       "title": "La famiglia Bruscolin",
       "date": "2027-01-10",
@@ -1985,6 +1937,22 @@
         "https://www.teatrodipergine.it/teatro/2951-closer"
       ],
       "source_name": "teatrodipergine.it",
+      "is_past": false
+    },
+    {
+      "id": "9a28ff780f39",
+      "title": "Book & tea time - Galeas per Montes, Navi per le montagne",
+      "date": "2027-01-13",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "Ingresso libero / Info n. 370.1245353",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/071412-666s.jpg",
+      "source_url": "https://www.crushsite.it/it/incontri/2027/book-tea-time-galeas-per-montes-navi-per-le-montagne.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/incontri/2027/book-tea-time-galeas-per-montes-navi-per-le-montagne.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -5427,6 +5395,54 @@
       "source_url": "https://www.cultura.trentino.it/content/view/full/753824",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753824"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "0e34c5ae08ac",
+      "title": "Pinocchio nel ventre della balena",
+      "date": "2027-03-23",
+      "time": "10:15",
+      "venue": "Teatro San Marco",
+      "location": "Trento",
+      "description": "La scuola va a teatro 2026/2027 | ore 10.15\nRISERVATO ALLE SCUOLE",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/753691",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/753691"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "a88124066652",
+      "title": "Soli, storia di una madre e del figlio Hikikimori",
+      "date": "2027-03-23",
+      "time": "11:00",
+      "venue": "Teatro Comunale di Pergine",
+      "location": "Pergine Valsugana",
+      "description": "Teatro per le scuole  2026-2027 | Teatro comunale di Pergine | ore 11.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/752961",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/752961"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "13457bea9f87",
+      "title": "Ma che razza di OTELLO?",
+      "date": "2027-03-23",
+      "time": "21:00",
+      "venue": "Palacongressi di Riva del Garda",
+      "location": "Riva del Garda",
+      "description": "Teatro di Riva del Garda Nago - Torbole | Stagione 2026/2027 | ore 21.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/754109",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/754109"
       ],
       "source_name": "cultura.trentino.it",
       "is_past": false
