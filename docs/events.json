@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T11:58:00.260762+00:00",
-  "count": 343,
+  "last_updated": "2026-12-23T21:46:53.342592+00:00",
+  "count": 344,
   "events": [
     {
       "id": "06d96a048e56",
@@ -5155,6 +5155,22 @@
       "source_url": "https://www.cultura.trentino.it/content/view/full/754649",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754649"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "f8c2cb4b241d",
+      "title": "Alfredino. L’Italia in fondo a un pozzo | APERTO AL PUBBLICO",
+      "date": "2027-03-16",
+      "time": "20:30",
+      "venue": "Teatro San Marco",
+      "location": "Trento",
+      "description": "La scuola va a teatro 2026/2027 | ore 20.30",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756573",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756573"
       ],
       "source_name": "cultura.trentino.it",
       "is_past": false
