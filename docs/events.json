@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T21:46:53.342592+00:00",
-  "count": 344,
+  "last_updated": "2026-12-24T12:03:42.300240+00:00",
+  "count": 349,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1044,22 +1044,6 @@
       "is_past": true
     },
     {
-      "id": "25f675dd4698",
-      "title": "Vita e avventure di Babbo Natale",
-      "date": "2026-12-23",
-      "time": "17:00",
-      "venue": "",
-      "location": "Garniga Terme",
-      "description": "Teatro di Garniga | Stagione 2026/2027 | ore 17.00",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/koiroylers-ai-generated-9616743/28098950-1-ita-IT/koiroylers-ai-generated-9616743_opengraph.jpg",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/755910",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/755910"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
       "id": "598107a59b3b",
       "title": "Rendez-vous",
       "date": "2026-12-24",
@@ -1739,7 +1723,7 @@
       "venue": "Cinema Teatro di Cembra Lisignago",
       "location": "Cembra Lisignago",
       "description": "ore 20.45",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/tenda-teatro-pixabay-ulma93/28093753-1-ita-IT/tenda-teatro-Pixabay-ulma93_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/753479",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753479"
@@ -2356,22 +2340,6 @@
       "is_past": false
     },
     {
-      "id": "4a4b8fea195b",
-      "title": "Tuti mati per i schei",
-      "date": "2027-01-17",
-      "time": "16:00",
-      "venue": "Teatro San Marco",
-      "location": "Trento",
-      "description": "ore 16.00",
-      "image_url": null,
-      "source_url": "https://www.cultura.trentino.it/content/view/full/754435",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/754435"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
       "id": "45a3ba2df9e7",
       "title": "Clownerentola",
       "date": "2027-01-17",
@@ -2383,6 +2351,22 @@
       "source_url": "https://www.cultura.trentino.it/content/view/full/754355",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754355"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "4a4b8fea195b",
+      "title": "Tuti mati per i schei",
+      "date": "2027-01-17",
+      "time": "16:00",
+      "venue": "Teatro San Marco",
+      "location": "Trento",
+      "description": "Palcoscenico Trentino 2027 | ore 16.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/754435",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/754435"
       ],
       "source_name": "cultura.trentino.it",
       "is_past": false
@@ -2852,6 +2836,22 @@
       "is_past": false
     },
     {
+      "id": "499243facd3a",
+      "title": "Sinistra o destra stessa minestra",
+      "date": "2027-01-24",
+      "time": "16:00",
+      "venue": "Teatro San Marco",
+      "location": "Trento",
+      "description": "Palcoscenico Trentino 2027 | ore 16.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756606",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756606"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
       "id": "ec7caa620a7e",
       "title": "Teresa che catturò il buio",
       "date": "2027-01-24",
@@ -3243,7 +3243,7 @@
       "time": "16:00",
       "venue": "Teatro San Marco",
       "location": "Trento",
-      "description": "ore 16.00",
+      "description": "Palcoscenico Trentino 2027 | ore 16.00",
       "image_url": null,
       "source_url": "https://www.cultura.trentino.it/content/view/full/753391",
       "source_urls": [
@@ -3531,7 +3531,7 @@
       "time": "16:00",
       "venue": "Teatro San Marco",
       "location": "Trento",
-      "description": "ore 16.00",
+      "description": "Palcoscenico Trentino 2027 | ore 16.00",
       "image_url": null,
       "source_url": "https://www.cultura.trentino.it/content/view/full/753465",
       "source_urls": [
@@ -3932,7 +3932,7 @@
       "time": "16:00",
       "venue": "Teatro San Marco",
       "location": "Trento",
-      "description": "ore 16.00",
+      "description": "Palcoscenico Trentino 2027 | ore 16.00",
       "image_url": null,
       "source_url": "https://www.cultura.trentino.it/content/view/full/754443",
       "source_urls": [
@@ -4204,7 +4204,7 @@
       "time": "16:00",
       "venue": "Teatro San Marco",
       "location": "Trento",
-      "description": "ore 16.00",
+      "description": "Palcoscenico Trentino 2027 | ore 16.00",
       "image_url": null,
       "source_url": "https://www.cultura.trentino.it/content/view/full/753484",
       "source_urls": [
@@ -4535,6 +4535,22 @@
       "is_past": false
     },
     {
+      "id": "2e08565f1c69",
+      "title": "La not dele streghe",
+      "date": "2027-02-28",
+      "time": "16:00",
+      "venue": "Teatro San Marco",
+      "location": "Trento",
+      "description": "Palcoscenico Trentino 2027 | ore 16.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756616",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756616"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
       "id": "bccf5bf5b946",
       "title": "Enrichetta dal ciuffo",
       "date": "2027-02-28",
@@ -4855,6 +4871,22 @@
       "is_past": false
     },
     {
+      "id": "0e8007a53f3f",
+      "title": "Otto volte mistero",
+      "date": "2027-03-07",
+      "time": "16:00",
+      "venue": "Teatro San Marco",
+      "location": "Trento",
+      "description": "Palcoscenico Trentino 2027 | ore 16.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756618",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756618"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
       "id": "d9e40a8b2771",
       "title": "Il cuoco con la gamba di legno",
       "date": "2027-03-07",
@@ -5112,6 +5144,22 @@
       "is_past": false
     },
     {
+      "id": "740dac99f2af",
+      "title": "Na gabia de mati",
+      "date": "2027-03-14",
+      "time": "16:00",
+      "venue": "Teatro San Marco",
+      "location": "Trento",
+      "description": "Palcoscenico Trentino 2027 | ore 16.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756620",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756620"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
       "id": "e535e282e02f",
       "title": "Marionette girovaghe cabaret",
       "date": "2027-03-14",
@@ -5320,6 +5368,22 @@
       "is_past": false
     },
     {
+      "id": "311df17f54da",
+      "title": "Na chitara en gondola",
+      "date": "2027-03-21",
+      "time": "16:00",
+      "venue": "Teatro San Marco",
+      "location": "Trento",
+      "description": "Palcoscenico Trentino 2027 | ore 16.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756622",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756622"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
       "id": "1de5dee3a828",
       "title": "L’isola del Tesoro",
       "date": "2027-03-21",
@@ -5477,6 +5541,22 @@
         "https://www.teatrodipergine.it/musica/2981-traces-and-roots"
       ],
       "source_name": "teatrodipergine.it",
+      "is_past": false
+    },
+    {
+      "id": "06f4218ba807",
+      "title": "Ma che razza di Otello?",
+      "date": "2027-03-24",
+      "time": "20:45",
+      "venue": "Teatro del Centro Scolastico di Borgo",
+      "location": "Borgo Valsugana",
+      "description": "Teatro di Borgo Valsugana | Stagione 2026/2027 | ore 20.45",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/753969",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/753969"
+      ],
+      "source_name": "cultura.trentino.it",
       "is_past": false
     },
     {
