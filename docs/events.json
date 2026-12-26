@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T21:48:09.331534+00:00",
-  "count": 351,
+  "last_updated": "2026-12-26T11:24:50.655948+00:00",
+  "count": 350,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1060,22 +1060,6 @@
       "is_past": true
     },
     {
-      "id": "d879636dc487",
-      "title": "Vendesi attività",
-      "date": "2026-12-25",
-      "time": "20:30",
-      "venue": "",
-      "location": "Roverè della Luna",
-      "description": "ore 20.30",
-      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/755719",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/755719"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
       "id": "367c708c4ec7",
       "title": "Nella vecchia fattoria",
       "date": "2026-12-26",
@@ -1627,7 +1611,7 @@
       "venue": "Teatro San Marco",
       "location": "Trento",
       "description": "La famiglia va a teatro 2026/2027 | ore 16.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/fvat-cappuccetto-rosso/28187528-1-ita-IT/FVAT-cappuccetto-rosso_opengraph.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/754386",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754386"
