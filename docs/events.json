@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T20:37:16.259323+00:00",
-  "count": 350,
+  "last_updated": "2026-12-27T11:33:00.546543+00:00",
+  "count": 348,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1060,70 +1060,6 @@
       "is_past": true
     },
     {
-      "id": "367c708c4ec7",
-      "title": "Nella vecchia fattoria",
-      "date": "2026-12-26",
-      "time": "15:30",
-      "venue": "Teatro San Marco",
-      "location": "Trento",
-      "description": "La famiglia va a teatro 2026/2027 | ore 15.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/fvat-una-renna-alla-vecchia-fattoria-1/28187384-1-ita-IT/FVAT-una-renna-alla-vecchia-fattoria-1_opengraph.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/754381",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/754381"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "444f290fdbb1",
-      "title": "Detective Magico Camillo",
-      "date": "2026-12-26",
-      "time": "16:00",
-      "venue": "",
-      "location": "Valfloriana",
-      "description": "ore 16.00",
-      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/754429",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/754429"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "9c4064767820",
-      "title": "Federazione dei Corpi Bandistici della Provincia di Trento in \"Gemme\"",
-      "date": "2026-12-26",
-      "time": "18:00",
-      "venue": "Teatro Auditorium, Via S. Croce, Trento",
-      "location": "Trento",
-      "description": "Banda Rappresentativa della Federazione dei Corpi Bandistici della Provincia di Trento / Direttore Marco Bazzoli / Con la straordinaria partecipazione di Loredana Cont Con «Gemme» la Banda Rappresentativa della Federazione dei Corpi Bandistici del Trentino celebra la ripresa della propria attività. Apre la serata l'«Inno alla Federazione» di Claudio Dorigato, felice auspicio per questo nuovo percorso. Il programma è un viaggio tra le diverse anime del repertorio bandistico: la grande trascrizion",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/071168-re34.jpg",
-      "source_url": "https://www.crushsite.it/it/musica/2026/federazione-dei-corpi-bandistici-della-provincia-di-trento-in-gemme.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/musica/2026/federazione-dei-corpi-bandistici-della-provincia-di-trento-in-gemme.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "6d68fcd44629",
-      "title": "Bentornati al sud",
-      "date": "2026-12-26",
-      "time": "20:30",
-      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
-      "location": "Vezzano - Vallelaghi",
-      "description": "informazioni, costi e calendario completo in www.artelaghi.it e www.trentinospettacoli.it",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/071075-04040404.jpg",
-      "source_url": "https://www.crushsite.it/it/cinema/2026/bentornati-al-sud_130542.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/cinema/2026/bentornati-al-sud_130542.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
       "id": "aec8ceeee53e",
       "title": "Il famoso canto di Natale del Signor Charles Dickens",
       "date": "2026-12-27",
@@ -1508,6 +1444,22 @@
       "is_past": false
     },
     {
+      "id": "2a712d8931fd",
+      "title": "Album di vaniglia. Ovvero: la vera storia della Befana - Teatro Bandito",
+      "date": "2027-01-06",
+      "time": "16:00",
+      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
+      "location": "Trento",
+      "description": "Teatro Bandito / ALBUM DI VANIGLIA. Ovvero: la vera storia della Befana / Di Francesca Zoccarato / Con Cristina Liporato e Francesca Zoccarato / Regia Dadde Visconti / Musiche originali Marco Pagani e Andrea Ruberti / Arrangiamenti Marco Pagani / Scenografie Alessandro Aresu / Costumi Mirella Salvischiani / Produzione Teatro Bandito Scappo a teatro Le Sorelle Vaniglia aprono le porte del loro laboratorio di pasticceria e invitano grandi e piccoli a scoprire una storia profumata di dolci, ricette",
+      "image_url": null,
+      "source_url": "https://www.crushsite.it/it/danza-teatro/2027/album-di-vaniglia-ovvero-la-vera-storia-della-befana-teatro-bandito.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/danza-teatro/2027/album-di-vaniglia-ovvero-la-vera-storia-della-befana-teatro-bandito.html"
+      ],
+      "source_name": "crushsite.it",
+      "is_past": false
+    },
+    {
       "id": "caa633924293",
       "title": "Prima del temporale",
       "date": "2027-01-07",
@@ -1553,6 +1505,22 @@
         "https://www.teatrodipergine.it/teatro/2950-nel-blu"
       ],
       "source_name": "teatrodipergine.it",
+      "is_past": false
+    },
+    {
+      "id": "7dd794286ee3",
+      "title": "Prima del temporale con Umberto Orsini",
+      "date": "2027-01-07",
+      "time": "20:30",
+      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
+      "location": "Trento",
+      "description": "Tutte le informazioni sul rinnovo o acquisto Abbonamento 26.27 cliccando qui / Lo spettacolo prevede: scene di violenza, uso di armi, uno sparo, linguaggio esplicito",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/071294-095445.jpg",
+      "source_url": "https://www.crushsite.it/it/danza-teatro/2027/prima-del-temporale-con-umberto-orsini.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/danza-teatro/2027/prima-del-temporale-con-umberto-orsini.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -1723,7 +1691,7 @@
       "venue": "Teatro San Gottardo di Mezzocorona",
       "location": "Mezzocorona",
       "description": "ore 20.45",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/755731",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/755731"
@@ -1739,7 +1707,7 @@
       "venue": "",
       "location": "Vallelaghi",
       "description": "ore 20.45",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/755732",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/755732"
