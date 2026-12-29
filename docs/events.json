@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T13:15:24.188116+00:00",
-  "count": 344,
+  "last_updated": "2026-12-29T22:34:24.425490+00:00",
+  "count": 355,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1316,6 +1316,22 @@
       "is_past": false
     },
     {
+      "id": "d2fd3dcea361",
+      "title": "Album di vaniglia. Ovvero: la vera storia della befana",
+      "date": "2027-01-06",
+      "time": "16:00",
+      "venue": "Teatro Sociale ",
+      "location": "Trento",
+      "description": "ore 16.00",
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/sfondo-ocra/27441268-1-ita-IT/sfondo-ocra_opengraph.jpg",
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756758",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756758"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
       "id": "2a712d8931fd",
       "title": "Album di vaniglia. Ovvero: la vera storia della Befana - Teatro Bandito",
       "date": "2027-01-06",
@@ -1620,6 +1636,22 @@
       "is_past": false
     },
     {
+      "id": "f8e2339aedc0",
+      "title": "Filippo Caccamo | Fuori di tela",
+      "date": "2027-01-10",
+      "time": "16:00",
+      "venue": "Auditorium Santa Chiara - Trento",
+      "location": "Trento",
+      "description": "ore 16.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756760",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756760"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
       "id": "689ca9e1e832",
       "title": "Il gatto col cappello",
       "date": "2027-01-10",
@@ -1643,7 +1675,7 @@
       "venue": "Teatro di Cognola",
       "location": "Trento",
       "description": "ore 17.00",
-      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
+      "image_url": null,
       "source_url": "https://www.cultura.trentino.it/content/view/full/755734",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/755734"
@@ -1697,6 +1729,38 @@
         "https://www.teatrodipergine.it/cinema/3039-the-debut-la-grande-occasione"
       ],
       "source_name": "teatrodipergine.it",
+      "is_past": false
+    },
+    {
+      "id": "5ce9cf437e32",
+      "title": "Hugo Cabret",
+      "date": "2027-01-12",
+      "time": "10:00",
+      "venue": "Auditorium Fausto Melotti",
+      "location": "Rovereto",
+      "description": "ore 10.00\nEVENTO RISERVATO ALLE SCUOLE",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756763",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756763"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "89a10c4f5e35",
+      "title": "Di Giulietta e del suo Romeo",
+      "date": "2027-01-12",
+      "time": "11:00",
+      "venue": "Teatro di Meano",
+      "location": "Trento",
+      "description": "Teatro per le scuole 2027 | Teatro di Meano | ore 11.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756786",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756786"
+      ],
+      "source_name": "cultura.trentino.it",
       "is_past": false
     },
     {
@@ -1786,7 +1850,7 @@
       "time": "10:00",
       "venue": "Auditorium Fausto Melotti",
       "location": "Rovereto",
-      "description": "Scappo a Teatro SCUOLE 2026/2027 | ore 10.00 SPETTACOLO RISERVATO ALLE SCUOLE",
+      "description": "C:SC Circuito Danza 2027 | Scappo a Teatro SCUOLE 2026/2027 | ore 10.00 SPETTACOLO RISERVATO ALLE SCUOLE",
       "image_url": null,
       "source_url": "https://www.cultura.trentino.it/content/view/full/751410",
       "source_urls": [
@@ -1823,6 +1887,22 @@
       "source_url": "https://www.cultura.trentino.it/content/view/full/753653",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753653"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "751f6513d8c4",
+      "title": "Amaranthus",
+      "date": "2027-01-15",
+      "time": "14:30",
+      "venue": "Teatro di Meano",
+      "location": "Trento",
+      "description": "La Terza stagione 2026-2027 | Teatro di Meano | ore 14.30",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756768",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756768"
       ],
       "source_name": "cultura.trentino.it",
       "is_past": false
@@ -3878,6 +3958,22 @@
       "is_past": false
     },
     {
+      "id": "f8ab94218cf7",
+      "title": "C’era 2 volte 1 cuore",
+      "date": "2027-02-15",
+      "time": "10:00",
+      "venue": "Teatro di Meano",
+      "location": "Trento",
+      "description": "Teatro per le scuole 2027 | Teatro di Meano | ore 10.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756785",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756785"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
       "id": "ca3c18356c83",
       "title": "Antonio Ornano - Il bar sotto il mare",
       "date": "2027-02-16",
@@ -4262,6 +4358,22 @@
       "is_past": false
     },
     {
+      "id": "f4d3ff2fe143",
+      "title": "Storia di un no",
+      "date": "2027-02-26",
+      "time": "10:30",
+      "venue": "Teatro di Meano",
+      "location": "Trento",
+      "description": "Teatro per le scuole 2027 | Teatro di Meano | ore 10.30",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756789",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756789"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
       "id": "a4284112651e",
       "title": "Mi chiamavano Tina. Sulle tracce di una rivoluzionaria antifascista",
       "date": "2027-02-26",
@@ -4370,6 +4482,22 @@
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753469",
         "https://www.cultura.trentino.it/content/view/full/752655"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "69843eb5e30a",
+      "title": "Angelo Amaro in Sempre peggio",
+      "date": "2027-02-27",
+      "time": "21:00",
+      "venue": "Teatro Cuminetti",
+      "location": "Trento",
+      "description": "Stand-up Trento | ore 21.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756780",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756780"
       ],
       "source_name": "cultura.trentino.it",
       "is_past": false
@@ -4674,6 +4802,38 @@
       "source_url": "https://www.cultura.trentino.it/content/view/full/754789",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/754789"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "29c0b79fb121",
+      "title": "Mondo",
+      "date": "2027-03-05",
+      "time": "10:00",
+      "venue": "Teatro di Meano",
+      "location": "Trento",
+      "description": "Teatro per le scuole 2027 | Teatro di Meano | ore 10.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756792",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756792"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "50bbb96159ef",
+      "title": "Una cena d'addio",
+      "date": "2027-03-05",
+      "time": "14:30",
+      "venue": "Teatro di Meano",
+      "location": "Trento",
+      "description": "La Terza stagione 2026-2027 | Teatro di Meano | ore 14.30",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756774",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756774"
       ],
       "source_name": "cultura.trentino.it",
       "is_past": false
@@ -5427,6 +5587,22 @@
       "source_url": "https://www.cultura.trentino.it/content/view/full/753969",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/753969"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "f802776f1b7e",
+      "title": "Serena Bongiovanni in Foramalocchiu",
+      "date": "2027-03-24",
+      "time": "21:00",
+      "venue": "Teatro Cuminetti",
+      "location": "Trento",
+      "description": "Stand-up Trento 2027 | ore 21.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756781",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756781"
       ],
       "source_name": "cultura.trentino.it",
       "is_past": false
