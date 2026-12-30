@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T22:34:24.425490+00:00",
-  "count": 355,
+  "last_updated": "2026-12-30T12:29:11.417034+00:00",
+  "count": 354,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1044,54 +1044,6 @@
       "is_past": true
     },
     {
-      "id": "2f41c7b71e8a",
-      "title": "Una renna alla vecchia fattoria",
-      "date": "2026-12-29",
-      "time": "15:30",
-      "venue": "Teatro San Marco",
-      "location": "Trento",
-      "description": "La famiglia va a teatro 2026/2027 | ore 15.30 e ore 17.30",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/fvat-una-renna-alla-vecchia-fattoria-2/28187465-1-ita-IT/FVAT-una-renna-alla-vecchia-fattoria-2_opengraph.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/754383",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/754383"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "947aae7164d0",
-      "title": "Amelia sulle tracce della storia",
-      "date": "2026-12-29",
-      "time": "16:00",
-      "venue": "Spazio Archeologico Sotterraneo del Sas",
-      "location": "Trento",
-      "description": "ore 16.00",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/sass/28256566-1-ita-IT/SASS_opengraph.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/756514",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/756514"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "86c99702e425",
-      "title": "Il pettirosso Robin",
-      "date": "2026-12-29",
-      "time": "17:00",
-      "venue": "Sala Consiliare, Via Marconi, Levico Terme (Tn)",
-      "location": "Levico Terme",
-      "description": "Ingresso libero e gratuito / Info n. 0461.710206, biblioteca@comune.levico-terme.tn.it",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/071464-fff.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/il-pettirosso-robin_131258.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2026/il-pettirosso-robin_131258.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
       "id": "6fada719cca6",
       "title": "Il famoso Canto di Natale del signor Charles Dickens",
       "date": "2026-12-30",
@@ -1332,22 +1284,6 @@
       "is_past": false
     },
     {
-      "id": "2a712d8931fd",
-      "title": "Album di vaniglia. Ovvero: la vera storia della Befana - Teatro Bandito",
-      "date": "2027-01-06",
-      "time": "16:00",
-      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
-      "location": "Trento",
-      "description": "Teatro Bandito / ALBUM DI VANIGLIA. Ovvero: la vera storia della Befana / Di Francesca Zoccarato / Con Cristina Liporato e Francesca Zoccarato / Regia Dadde Visconti / Musiche originali Marco Pagani e Andrea Ruberti / Arrangiamenti Marco Pagani / Scenografie Alessandro Aresu / Costumi Mirella Salvischiani / Produzione Teatro Bandito Scappo a teatro Le Sorelle Vaniglia aprono le porte del loro laboratorio di pasticceria e invitano grandi e piccoli a scoprire una storia profumata di dolci, ricette",
-      "image_url": null,
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2027/album-di-vaniglia-ovvero-la-vera-storia-della-befana-teatro-bandito.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2027/album-di-vaniglia-ovvero-la-vera-storia-della-befana-teatro-bandito.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
       "id": "caa633924293",
       "title": "Prima del temporale",
       "date": "2027-01-07",
@@ -1396,22 +1332,6 @@
       "is_past": false
     },
     {
-      "id": "7dd794286ee3",
-      "title": "Prima del temporale con Umberto Orsini",
-      "date": "2027-01-07",
-      "time": "20:30",
-      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
-      "location": "Trento",
-      "description": "Tutte le informazioni sul rinnovo o acquisto Abbonamento 26.27 cliccando qui",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/071294-095445.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2027/prima-del-temporale-con-umberto-orsini.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2027/prima-del-temporale-con-umberto-orsini.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
       "id": "ed713fa64b3a",
       "title": "Elias Nardi Project",
       "date": "2027-01-08",
@@ -1425,22 +1345,6 @@
         "https://www.teatrodipergine.it/musica/3046-elias-nardi-project-generi-misti"
       ],
       "source_name": "teatrodipergine.it",
-      "is_past": false
-    },
-    {
-      "id": "fb73aa0cdfa4",
-      "title": "Discovering Morricone Vol. 3",
-      "date": "2027-01-08",
-      "time": "20:00",
-      "venue": "Teatro Auditorium, Via S. Croce, Trento",
-      "location": "Trento",
-      "description": "L’unico e straordinario omaggio alla musica del grande compositore italiano Ennio Morricone si arricchisce di nuove opere, anche alcune meno conosciute ma di grande bellezza e grandi classici, tratte dall’infinito repertorio del Maestro. Nasce così il nuovo programma “Discovering Morricone”. Non si tratta solo di un concerto, ma di un viaggio fatto di parole, suggestioni ed esecuzioni solistiche, che accompagna il pubblico attraverso i decenni che hanno segnato il cinema e la musica italiana e i",
-      "image_url": null,
-      "source_url": "https://www.crushsite.it/it/musica/2027/discovering-morricone-vol-3.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/musica/2027/discovering-morricone-vol-3.html"
-      ],
-      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -1675,7 +1579,7 @@
       "venue": "Teatro di Cognola",
       "location": "Trento",
       "description": "ore 17.00",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/755734",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/755734"
@@ -1707,7 +1611,7 @@
       "venue": "Cinema Teatro Dolomiti di Coredo",
       "location": "Predaia",
       "description": "ore 17.30",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/extension/ngopengraph/design/standard/images/opengraph_default_image.png",
       "source_url": "https://www.cultura.trentino.it/content/view/full/755735",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/755735"
@@ -1873,6 +1777,22 @@
         "https://www.teatrodipergine.it/musica/2979-fragrancia-de-tango"
       ],
       "source_name": "teatrodipergine.it",
+      "is_past": false
+    },
+    {
+      "id": "76b112729622",
+      "title": "Ballo liscio con musica dal vivo",
+      "date": "2027-01-14",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "Quota di partecipazione € 8 / Tesseramento ArteLaghi obbligatorio € 5 annuali",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070114-798987.jpg",
+      "source_url": "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -2516,6 +2436,22 @@
       "is_past": false
     },
     {
+      "id": "57182e59d935",
+      "title": "Spazio Ultima dentiera",
+      "date": "2027-01-22",
+      "time": "21:00",
+      "venue": "Cinema Teatro Comunale di Tione",
+      "location": "Tione di Trento",
+      "description": "ore 21.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756815",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756815"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
       "id": "9c2ed046081d",
       "title": "Riccardo Tesi, Quartetto Elastico - Paesaggi Sonori",
       "date": "2027-01-22",
@@ -2945,6 +2881,22 @@
         "https://www.cultura.trentino.it/content/view/full/751412"
       ],
       "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "0e46bd1d08f6",
+      "title": "Ballo liscio con musica dal vivo",
+      "date": "2027-01-28",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "Quota di partecipazione € 8 / Tesseramento ArteLaghi obbligatorio € 5 annuali",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070114-798987.jpg",
+      "source_url": "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131472.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131472.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -3602,6 +3554,22 @@
         "https://www.teatrodipergine.it/teatro/2952-misurare-il-salto-delle-rane"
       ],
       "source_name": "teatrodipergine.it",
+      "is_past": false
+    },
+    {
+      "id": "23e7375d7d68",
+      "title": "Ballo liscio con musica dal vivo",
+      "date": "2027-02-11",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "Quota di partecipazione € 8 / Tesseramento ArteLaghi obbligatorio € 5 annuali",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070114-798987.jpg",
+      "source_url": "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131473.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131473.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -4339,6 +4307,22 @@
         "https://www.teatrodipergine.it/musica/2980-paesaggio-argentino"
       ],
       "source_name": "teatrodipergine.it",
+      "is_past": false
+    },
+    {
+      "id": "10fd50ec7391",
+      "title": "Ballo liscio con musica dal vivo",
+      "date": "2027-02-25",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "Quota di partecipazione € 8 / Tesseramento ArteLaghi obbligatorio € 5 annuali",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070114-798987.jpg",
+      "source_url": "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131474.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131474.html"
+      ],
+      "source_name": "crushsite.it",
       "is_past": false
     },
     {
