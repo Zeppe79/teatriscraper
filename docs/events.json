@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T12:29:11.417034+00:00",
+  "last_updated": "2026-12-30T22:38:26.990698+00:00",
   "count": 354,
   "events": [
     {
@@ -1076,22 +1076,6 @@
       "is_past": false
     },
     {
-      "id": "8e8d8c89b61c",
-      "title": "L'illusionista - Luca Bono",
-      "date": "2026-12-31",
-      "time": "20:30",
-      "venue": "Teatro Sociale, Via Oss Mazzurana, Trento",
-      "location": "Trento",
-      "description": "Scritto da Luca Bono / Con Ariel Ogle / Regia di Arturo Brachetti / Produzione Muvix Europa Natale a Teatro Dimenticate il classico mago con cilindro, bacchetta e frac, perché Luca Bono è sì uno straordinario illusionista, ma soprattutto un ragazzo normale in grado di fare cose eccezionali. In scena assisteremo ad un percorso spettacolare e tecnologico tra illusioni di grande effetto scenico ed emotivo, manipolazione di oggetti e close up. Ma non si tratta di uno show di sole illusioni, bensì di",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/070580-4934934.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2026/lillusionista-luca-bono.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2026/lillusionista-luca-bono.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
       "id": "a12832eff749",
       "title": "Confronti - Concerto di Capodanno",
       "date": "2027-01-01",
@@ -1121,38 +1105,6 @@
         "https://www.cultura.trentino.it/content/view/full/755721"
       ],
       "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "9621613a731f",
-      "title": "C'era una volta... Disney",
-      "date": "2027-01-02",
-      "time": "21:00",
-      "venue": "Teatro Auditorium, Via S. Croce, Trento",
-      "location": "Trento",
-      "description": "Informazioni complete e biglietti: https://www.centrosantachiara.it",
-      "image_url": null,
-      "source_url": "https://www.crushsite.it/it/musica/2027/cera-una-volta-disney.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/musica/2027/cera-una-volta-disney.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "42880f00f058",
-      "title": "Pimpa. Il musical a Pois - Fondazione AIDA",
-      "date": "2027-01-03",
-      "time": "16:30",
-      "venue": "Auditorium Melotti, Corso Bettini, Rovereto (Tn)",
-      "location": "Rovereto",
-      "description": "Con Gloria Zamprogno, Jacopo Violi, Matteo Fresch, Irene Albanese / Drammaturgia Francesco Tullio Altan e Enzo d’Alò / Aiuto regia Maria Selene Farinelli / Regia Enzo d’Alò / Consulenza artistica Simone Dini Gandini / Musiche Eleonora Beddini / Coreografie Elisa Cipriani / Scenografie Luca Zanolli e Mariangela Mazzeo / Costumi Mariangela Mazzeo / Light designer Alberto Gottardi / Un co-produzione Fondazione AIDA ets, Centro Servizi Culturali Santa Chiara, Teatro Comunale Mario Del Monaco, Teatro",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/071293-0494934.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2027/pimpa-il-musical-a-pois-fondazione-aida.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2027/pimpa-il-musical-a-pois-fondazione-aida.html"
-      ],
-      "source_name": "crushsite.it",
       "is_past": false
     },
     {
@@ -1247,22 +1199,6 @@
       "source_url": "https://www.crushsite.it/it/cinema/2027/bentornati-al-sud.html",
       "source_urls": [
         "https://www.crushsite.it/it/cinema/2027/bentornati-al-sud.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
-      "id": "abd1a6932028",
-      "title": "Cosmos",
-      "date": "2027-01-05",
-      "time": "20:30",
-      "venue": "Teatro Comunale, Piazza Garibaldi 5/g, Pergine Valsugana (Tn)",
-      "location": "Pergine Valsugana",
-      "description": "Direttore artistico e coreografo Anthony Heinl / Co- direttrice artistica e coreografa Nadessja Casavecchia Light Designer e Direttore Tecnico Adriano Pisi / Direttori di Palco Daniele Martini e Tommaso Contu / Laser Effects Simone Sparky / Costumi Daniela Molinini / Management Live Arts Management Danza eVolution dance theater accompagna lo spettatore in un viaggio attraverso luoghi sconosciuti, in cui scienza e comprensione cedono il passo all’immaginazione. In caduta libera fra immensità e so",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/068969-cosmos2.jpg",
-      "source_url": "https://www.crushsite.it/it/danza-teatro/2027/cosmos_130886.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/danza-teatro/2027/cosmos_130886.html"
       ],
       "source_name": "crushsite.it",
       "is_past": false
@@ -5047,6 +4983,22 @@
       "is_past": false
     },
     {
+      "id": "02829de02c54",
+      "title": "Ballo liscio con musica dal vivo",
+      "date": "2027-03-11",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "Quota di partecipazione € 8 / Tesseramento ArteLaghi obbligatorio € 5 annuali",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070114-798987.jpg",
+      "source_url": "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131475.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131475.html"
+      ],
+      "source_name": "crushsite.it",
+      "is_past": false
+    },
+    {
       "id": "1a5524acbf1f",
       "title": "Soli. Storia di una madre e del figlio Hikikomori",
       "date": "2027-03-11",
@@ -5624,6 +5576,22 @@
       "is_past": false
     },
     {
+      "id": "c801bd725be9",
+      "title": "Ballo liscio con musica dal vivo",
+      "date": "2027-03-25",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "Quota di partecipazione € 8 / Tesseramento ArteLaghi obbligatorio € 5 annuali",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070114-798987.jpg",
+      "source_url": "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131476.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131476.html"
+      ],
+      "source_name": "crushsite.it",
+      "is_past": false
+    },
+    {
       "id": "559e058c3270",
       "title": "Ma che razza di Otello?",
       "date": "2027-03-25",
@@ -5667,6 +5635,38 @@
       "source_url": "https://www.crushsite.it/it/musica/2027/sam-ghezzi-the-roaring-cats-paesaggi-sonori.html",
       "source_urls": [
         "https://www.crushsite.it/it/musica/2027/sam-ghezzi-the-roaring-cats-paesaggi-sonori.html"
+      ],
+      "source_name": "crushsite.it",
+      "is_past": false
+    },
+    {
+      "id": "6d3bd6ce5940",
+      "title": "Ballo liscio con musica dal vivo",
+      "date": "2027-04-08",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "Quota di partecipazione € 8 / Tesseramento ArteLaghi obbligatorio € 5 annuali",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070114-798987.jpg",
+      "source_url": "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131477.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131477.html"
+      ],
+      "source_name": "crushsite.it",
+      "is_past": false
+    },
+    {
+      "id": "304f5dac8cdc",
+      "title": "Ballo liscio con musica dal vivo",
+      "date": "2027-04-22",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "Quota di partecipazione € 8 / Tesseramento ArteLaghi obbligatorio € 5 annuali",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070114-798987.jpg",
+      "source_url": "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131478.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131478.html"
       ],
       "source_name": "crushsite.it",
       "is_past": false
