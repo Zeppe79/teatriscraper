@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-30T22:38:26.990698+00:00",
-  "count": 354,
+  "last_updated": "2026-12-31T12:51:17.253902+00:00",
+  "count": 355,
   "events": [
     {
       "id": "06d96a048e56",
@@ -1044,38 +1044,6 @@
       "is_past": true
     },
     {
-      "id": "6fada719cca6",
-      "title": "Il famoso Canto di Natale del signor Charles Dickens",
-      "date": "2026-12-30",
-      "time": "17:00",
-      "venue": "",
-      "location": "Predazzo",
-      "description": "ore 17.00",
-      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/8-23/28218223-3-ita-IT/8-2_opengraph.png",
-      "source_url": "https://www.cultura.trentino.it/content/view/full/756411",
-      "source_urls": [
-        "https://www.cultura.trentino.it/content/view/full/756411"
-      ],
-      "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "b7958ab791c1",
-      "title": "Avengers: Doomsday",
-      "date": "2026-12-30",
-      "time": "20:30",
-      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
-      "location": "Vezzano - Vallelaghi",
-      "description": "informazioni, costi e calendario completo in www.artelaghi.it e www.trentinospettacoli.it",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/071076-0445.jpg",
-      "source_url": "https://www.crushsite.it/it/cinema/2026/avengers-doomsday_130683.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/cinema/2026/avengers-doomsday_130683.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
-    },
-    {
       "id": "a12832eff749",
       "title": "Confronti - Concerto di Capodanno",
       "date": "2027-01-01",
@@ -1483,7 +1451,7 @@
       "venue": "Auditorium Santa Chiara - Trento",
       "location": "Trento",
       "description": "ore 16.00",
-      "image_url": null,
+      "image_url": "https://www.cultura.trentino.it/var/001/storage/images/media/images/sfondo-ocra/27441268-1-ita-IT/sfondo-ocra_opengraph.jpg",
       "source_url": "https://www.cultura.trentino.it/content/view/full/756760",
       "source_urls": [
         "https://www.cultura.trentino.it/content/view/full/756760"
@@ -5624,6 +5592,38 @@
       "is_past": false
     },
     {
+      "id": "4db33888dea4",
+      "title": "Orlando",
+      "date": "2027-03-31",
+      "time": "19:30",
+      "venue": "Teatro Sociale ",
+      "location": "Trento",
+      "description": "Teatro Sociale di Trento | Stagione 2026/2027 | il 31 marzo alle ore 19.30\nil 1. e il 2 aprile alle ore 20.30\nil 3 aprile alle ore 18.00\nil 4 aprile alle ore 16.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/747777",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/747777"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
+      "id": "a8ccdca4e5ec",
+      "title": "Ale e Franz - Capitol'ho",
+      "date": "2027-03-31",
+      "time": "21:00",
+      "venue": "Auditorium Santa Chiara - Trento",
+      "location": "Trento",
+      "description": "ore 21.00",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/750498",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/750498"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
       "id": "50e051831a38",
       "title": "Sam Ghezzi & The Roaring Cats - Paesaggi Sonori",
       "date": "2027-04-02",
@@ -5667,6 +5667,22 @@
       "source_url": "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131478.html",
       "source_urls": [
         "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131478.html"
+      ],
+      "source_name": "crushsite.it",
+      "is_past": false
+    },
+    {
+      "id": "35b617578f44",
+      "title": "Ballo liscio con musica dal vivo",
+      "date": "2027-05-06",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "Quota di partecipazione € 8 / Tesseramento ArteLaghi obbligatorio € 5 annuali",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070114-798987.jpg",
+      "source_url": "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131479.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131479.html"
       ],
       "source_name": "crushsite.it",
       "is_past": false
