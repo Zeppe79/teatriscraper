@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31T22:27:38.942950+00:00",
-  "count": 355,
+  "last_updated": "2027-01-01T13:21:56.353779+00:00",
+  "count": 348,
   "events": [
     {
       "id": "06d96a048e56",
@@ -929,102 +929,6 @@
         "https://www.teatrodivillazzano.it/event/la-magia-delle-leggende/"
       ],
       "source_name": "teatrodivillazzano.it",
-      "is_past": true
-    },
-    {
-      "id": "8de80541788e",
-      "title": "Sîrat",
-      "date": "2026-12-01",
-      "time": "20:30",
-      "venue": "Teatro Lux",
-      "location": "Pergine Valsugana",
-      "description": "Cineforum Effetto Festival",
-      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Cinema/sirat1.jpg",
-      "source_url": "https://www.teatrodipergine.it/component/content/article/118-archivio/archivio-2026-2027/cinema-2026-2027/2998-sirat-cineforum",
-      "source_urls": [
-        "https://www.teatrodipergine.it/component/content/article/118-archivio/archivio-2026-2027/cinema-2026-2027/2998-sirat-cineforum"
-      ],
-      "source_name": "teatrodipergine.it",
-      "is_past": true
-    },
-    {
-      "id": "da5a41d1a8c8",
-      "title": "Christmas dream - La bellezza della vita",
-      "date": "2026-12-02",
-      "time": "20:00",
-      "venue": "Teatro Lux",
-      "location": "Pergine Valsugana",
-      "description": "Mercoledì 2 dicembre 2026 - ore 20.00",
-      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Eventi/christmasdream1.jpg",
-      "source_url": "https://www.teatrodipergine.it/component/content/article/122-archivio/archivio-2026-2027/altri-eventi-2026-2027/3029-christmas-dream-2026",
-      "source_urls": [
-        "https://www.teatrodipergine.it/component/content/article/122-archivio/archivio-2026-2027/altri-eventi-2026-2027/3029-christmas-dream-2026"
-      ],
-      "source_name": "teatrodipergine.it",
-      "is_past": true
-    },
-    {
-      "id": "2dd8279584f4",
-      "title": "La (in)coscienza di Zeno",
-      "date": "2026-12-03",
-      "time": "20:30",
-      "venue": "Teatro Lux",
-      "location": "Pergine Valsugana",
-      "description": "Stagione Teatrale",
-      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/laincoscienzadizeno1.jpg",
-      "source_url": "https://www.teatrodipergine.it/component/content/article/117-archivio/archivio-2026-2027/teatro-2026-2027/2948-la-incoscienza-di-zeno",
-      "source_urls": [
-        "https://www.teatrodipergine.it/component/content/article/117-archivio/archivio-2026-2027/teatro-2026-2027/2948-la-incoscienza-di-zeno"
-      ],
-      "source_name": "teatrodipergine.it",
-      "is_past": true
-    },
-    {
-      "id": "bebffbd39d9d",
-      "title": "Ma come siamo contenti",
-      "date": "2026-12-04",
-      "time": "15:30",
-      "venue": "Teatro Lux",
-      "location": "Pergine Valsugana",
-      "description": "Altri eventi - La Terza Stagione",
-      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Eventi/macomesiamocontenti1.jpg",
-      "source_url": "https://www.teatrodipergine.it/component/content/article/122-archivio/archivio-2026-2027/altri-eventi-2026-2027/3031-ma-come-siamo-contenti",
-      "source_urls": [
-        "https://www.teatrodipergine.it/component/content/article/122-archivio/archivio-2026-2027/altri-eventi-2026-2027/3031-ma-come-siamo-contenti"
-      ],
-      "source_name": "teatrodipergine.it",
-      "is_past": true
-    },
-    {
-      "id": "3d799b9650d2",
-      "title": "Ma come siamo contenti",
-      "date": "2026-12-05",
-      "time": "16:00",
-      "venue": "Teatro Lux",
-      "location": "Pergine Valsugana",
-      "description": "Altri eventi - La Terza Stagione",
-      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Eventi/macomesiamocontenti1.jpg",
-      "source_url": "https://www.teatrodipergine.it/component/content/article/122-archivio/archivio-2026-2027/altri-eventi-2026-2027/3031-ma-come-siamo-contenti",
-      "source_urls": [
-        "https://www.teatrodipergine.it/component/content/article/122-archivio/archivio-2026-2027/altri-eventi-2026-2027/3031-ma-come-siamo-contenti"
-      ],
-      "source_name": "teatrodipergine.it",
-      "is_past": true
-    },
-    {
-      "id": "fd885007f182",
-      "title": "Ma come siamo contenti",
-      "date": "2026-12-06",
-      "time": "16:00",
-      "venue": "Teatro Lux",
-      "location": "Pergine Valsugana",
-      "description": "Altri eventi - La Terza Stagione",
-      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Eventi/macomesiamocontenti1.jpg",
-      "source_url": "https://www.teatrodipergine.it/component/content/article/122-archivio/archivio-2026-2027/altri-eventi-2026-2027/3031-ma-come-siamo-contenti",
-      "source_urls": [
-        "https://www.teatrodipergine.it/component/content/article/122-archivio/archivio-2026-2027/altri-eventi-2026-2027/3031-ma-come-siamo-contenti"
-      ],
-      "source_name": "teatrodipergine.it",
       "is_past": true
     },
     {
@@ -3026,22 +2930,6 @@
         "https://www.cultura.trentino.it/content/view/full/754645"
       ],
       "source_name": "cultura.trentino.it",
-      "is_past": false
-    },
-    {
-      "id": "75bef2c7435c",
-      "title": "Ma come siamo contenti",
-      "date": "2027-01-31",
-      "time": null,
-      "venue": "Teatro Lux",
-      "location": "Pergine Valsugana",
-      "description": "Altri eventi - La Terza Stagione",
-      "image_url": "https://www.teatrodipergine.it/images/articoli/2026-2027/Eventi/macomesiamocontenti1.jpg",
-      "source_url": "https://www.teatrodipergine.it/component/content/article/122-archivio/archivio-2026-2027/altri-eventi-2026-2027/3031-ma-come-siamo-contenti",
-      "source_urls": [
-        "https://www.teatrodipergine.it/component/content/article/122-archivio/archivio-2026-2027/altri-eventi-2026-2027/3031-ma-come-siamo-contenti"
-      ],
-      "source_name": "teatrodipergine.it",
       "is_past": false
     },
     {
