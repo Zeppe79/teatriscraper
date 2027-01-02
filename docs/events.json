@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T22:31:27.324394+00:00",
-  "count": 348,
+  "last_updated": "2027-01-02T11:54:29.502630+00:00",
+  "count": 349,
   "events": [
     {
       "id": "06d96a048e56",
@@ -946,22 +946,6 @@
       ],
       "source_name": "teatrodivillazzano.it",
       "is_past": true
-    },
-    {
-      "id": "a12832eff749",
-      "title": "Confronti - Concerto di Capodanno",
-      "date": "2027-01-01",
-      "time": "17:00",
-      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
-      "location": "Vezzano - Vallelaghi",
-      "description": "Entrata libera e gratuita",
-      "image_url": "https://www.crushsite.it/upload/images/media/large/071017-1225.jpg",
-      "source_url": "https://www.crushsite.it/it/musica/2027/confronti-concerto-di-capodanno.html",
-      "source_urls": [
-        "https://www.crushsite.it/it/musica/2027/confronti-concerto-di-capodanno.html"
-      ],
-      "source_name": "crushsite.it",
-      "is_past": false
     },
     {
       "id": "049f1f2de0e2",
@@ -5512,6 +5496,22 @@
       "is_past": false
     },
     {
+      "id": "78fc7f0b5faa",
+      "title": "Volevo solo vedere il mare",
+      "date": "2027-04-02",
+      "time": "20:30",
+      "venue": "Teatro di Meano",
+      "location": "Trento",
+      "description": "Fuoristagione 2026-2027 | Teatro di Meano | ore 20.30",
+      "image_url": null,
+      "source_url": "https://www.cultura.trentino.it/content/view/full/756874",
+      "source_urls": [
+        "https://www.cultura.trentino.it/content/view/full/756874"
+      ],
+      "source_name": "cultura.trentino.it",
+      "is_past": false
+    },
+    {
       "id": "50e051831a38",
       "title": "Sam Ghezzi & The Roaring Cats - Paesaggi Sonori",
       "date": "2027-04-02",
@@ -5571,6 +5571,22 @@
       "source_url": "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131479.html",
       "source_urls": [
         "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131479.html"
+      ],
+      "source_name": "crushsite.it",
+      "is_past": false
+    },
+    {
+      "id": "730946f78cad",
+      "title": "Ballo liscio con musica dal vivo",
+      "date": "2027-05-20",
+      "time": "20:30",
+      "venue": "Teatro Valle dei Laghi, Via Stoppani, Vezzano - Vallelaghi (Tn)",
+      "location": "Vezzano - Vallelaghi",
+      "description": "Quota di partecipazione € 8 / Tesseramento ArteLaghi obbligatorio € 5 annuali",
+      "image_url": "https://www.crushsite.it/upload/images/media/large/070114-798987.jpg",
+      "source_url": "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131480.html",
+      "source_urls": [
+        "https://www.crushsite.it/it/incontri/2027/ballo-liscio-con-musica-dal-vivo_131480.html"
       ],
       "source_name": "crushsite.it",
       "is_past": false
